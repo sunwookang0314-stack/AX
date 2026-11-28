@@ -1,0 +1,410 @@
+{
+ "run": "b01",
+ "checked_at": "2026-11-23 08:53",
+ "run_day_kst": "2026-11-23",
+ "made": {
+  "rows": 10,
+  "open_steps": 14
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "기사 원문",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=643572",
+   "final": "https://www.seoulfn.com/news/articleView.html?idxno=643572",
+   "host": "www.seoulfn.com",
+   "status": 200,
+   "error": null,
+   "og_title": "'블랙먼데이' 우려 긴급 F4회의, 18년 만에 증시안정펀드 가동되나 < 정책 < 정책/경제일반 < 기사본문 - 서울파이낸스",
+   "site": "서울파이낸스",
+   "published_raw": "2026-11-23T05:14:14+09:00",
+   "modified_raw": "2026-11-23T08:13:07+09:00",
+   "published_kst": "2026-11-23 05:14",
+   "shown": [
+    "업데이트 2026-11-23 08:13",
+    "입력 2026-11-23 05:14"
+   ],
+   "first_kst": "2026-11-23 05:14",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "기사 원문",
+   "url": "https://www.mk.co.kr/news/economy/12215808",
+   "final": "https://www.mk.co.kr/news/economy/12215808",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "차기 은행연합회장에 박종복 전 SC제일은행장 단독 추천 - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-23T08:45:27+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 08:45",
+   "shown": [
+    "입력 2026-11-23 08:45"
+   ],
+   "first_kst": "2026-11-23 08:45",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "기사 원문",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2495516",
+   "final": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2495516",
+   "host": "www.enewstoday.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한전, 한 달 만에 또 개인정보 유출···이번엔 152만명 피해",
+   "site": "이뉴스투데이",
+   "published_raw": "2026-11-23T08:17:58+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 08:17",
+   "shown": [
+    "입력 2026-11-23 08:17"
+   ],
+   "first_kst": "2026-11-23 08:17",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "기사 원문",
+   "url": "https://www.chosun.com/economy/money/2026/11/23/WFCVOZ62ZFG73I2S7IIJEHTWC4/",
+   "final": "https://www.chosun.com/economy/money/2026/11/23/WFCVOZ62ZFG73I2S7IIJEHTWC4/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "코스피 ‘검은 월요일’ 오나...증권가 “4500 바닥에 무게, 최악의 경우 4000까지 후퇴”",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T23:20:28.702Z",
+   "modified_raw": "2026-11-22T23:52:43.543Z",
+   "published_kst": "2026-11-23 08:20",
+   "shown": [],
+   "first_kst": "2026-11-23 08:25",
+   "fusion": {
+    "first_publish_date": "2026-11-22T23:25:54.509Z",
+    "display_date": "2026-11-22T23:25:54.509Z",
+    "created_date": "2026-11-22T23:20:28.702Z",
+    "last_updated_date": "2026-11-22T23:52:43.543Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "기사 원문",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445929",
+   "final": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445929",
+   "host": "news.einfomax.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[증시 AI충격파] 삼성증권 \"코스피, 하단 지지선 4,300선 될 것\"",
+   "site": "연합인포맥스",
+   "published_raw": "2026-11-23T08:19:48+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 08:19",
+   "shown": [
+    "입력 2026-11-23 08:19",
+    "수정 2026-11-23 08:20"
+   ],
+   "first_kst": "2026-11-23 08:19",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "기사 원문",
+   "url": "https://www.hankyung.com/article/2026112328607",
+   "final": "https://www.hankyung.com/article/2026112328607",
+   "host": "www.hankyung.com",
+   "status": 200,
+   "error": null,
+   "og_title": "무섭게 떨어졌는데 또 샀다…개미들 퇴직연금 베팅한 곳",
+   "site": "한국경제",
+   "published_raw": "2026-11-23T07:28:15+09:00",
+   "modified_raw": "2026-11-23T07:40:00+09:00",
+   "published_kst": "2026-11-23 07:28",
+   "shown": [
+    "입력 2026-11-23 07:28",
+    "수정 2026-11-23 07:40"
+   ],
+   "first_kst": "2026-11-23 07:28",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "기사 원문",
+   "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=199302",
+   "final": "https://www.alphabiz.co.kr/news/articleView.html?idxno=199302",
+   "host": "www.alphabiz.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[분석] 다시 매크로 이벤트로 시선 이동..한국 금통위와 美 물가 - 알파경제",
+   "site": "알파경제",
+   "published_raw": "2026-11-23T08:00:00+09:00",
+   "modified_raw": "2026-11-23T08:00:00+09:00",
+   "published_kst": "2026-11-23 08:00",
+   "shown": [
+    "입력 2026-11-23 08:00"
+   ],
+   "first_kst": "2026-11-23 08:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "기사 원문",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1732574",
+   "final": "https://www.ebn.co.kr/news/articleView.html?idxno=1732574",
+   "host": "www.ebn.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "달러자산 쌓아도 환율 불안…해외증권투자가 변동성 키워 - 이비엔(EBN)뉴스센터",
+   "site": "이비엔(EBN)뉴스센터",
+   "published_raw": "2026-11-23T06:00:00+09:00",
+   "modified_raw": "2026-11-23T07:26:22+09:00",
+   "published_kst": "2026-11-23 06:00",
+   "shown": [
+    "입력 2026-11-23 06:00",
+    "수정 2026-11-23 07:26"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "기사 원문",
+   "url": "http://www.a-news.co.kr/news/articleView.html?idxno=429518",
+   "final": "http://www.a-news.co.kr/news/articleView.html?idxno=429518",
+   "host": "www.a-news.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "내년 공시가 현실화율 동결…비강남·경기남부 상승률 비상 - 국회뉴스",
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [],
+   "first_kst": null,
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": null
+  },
+  {
+   "i": 9,
+   "anchor": "기사 원문",
+   "url": "https://www.mk.co.kr/news/society/12215765",
+   "final": "https://www.mk.co.kr/news/society/12215765",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“남성 100만원 벌 때 여성은 72만원”…한국의 씁쓸한 현실 - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-23T06:34:42+09:00",
+   "modified_raw": "2026-11-23T06:48:40+09:00",
+   "published_kst": "2026-11-23 06:34",
+   "shown": [
+    "입력 2026-11-23 06:34",
+    "업데이트 2026-11-23 06:48"
+   ],
+   "first_kst": "2026-11-23 06:34",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "'블랙먼데이' 우려 긴급 F4회의, 18년 만에 증안펀드 가동되나",
+   "og_title": "'블랙먼데이' 우려 긴급 F4회의, 18년 만에 증시안정펀드 가동되나 < 정책 < 정책/경제일반 < 기사본문 - 서울파이낸스",
+   "title_same": false,
+   "time_row": "2026.11.23 05:14 (수정 05:46)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "업데이트 2026-11-23 08:13",
+    "입력 2026-11-23 05:14"
+   ],
+   "first_kst": "2026-11-23 05:14",
+   "published_kst": "2026-11-23 05:14",
+   "status": 200,
+   "today": true,
+   "press_row": "서울파이낸스",
+   "site": "서울파이낸스"
+  },
+  {
+   "row": 1,
+   "title": "차기 은행연합회장에 박종복 전 SC제일은행장 단독 추천",
+   "og_title": "차기 은행연합회장에 박종복 전 SC제일은행장 단독 추천 - 매일경제",
+   "title_same": true,
+   "time_row": "2026.11.23 08:45",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 08:45"
+   ],
+   "first_kst": "2026-11-23 08:45",
+   "published_kst": "2026-11-23 08:45",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 2,
+   "title": "한전, 한 달 만에 또 개인정보 유출···이번엔 152만명 피해",
+   "og_title": "한전, 한 달 만에 또 개인정보 유출···이번엔 152만명 피해",
+   "title_same": true,
+   "time_row": "2026.11.23 08:17",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 08:17"
+   ],
+   "first_kst": "2026-11-23 08:17",
+   "published_kst": "2026-11-23 08:17",
+   "status": 200,
+   "today": true,
+   "press_row": "이뉴스투데이",
+   "site": "이뉴스투데이"
+  },
+  {
+   "row": 3,
+   "title": "코스피 '검은 월요일' 오나...증권가 “4500 바닥에 무게...최악의 경우 4000까지 후퇴”",
+   "og_title": "코스피 ‘검은 월요일’ 오나...증권가 “4500 바닥에 무게, 최악의 경우 4000까지 후퇴”",
+   "title_same": true,
+   "time_row": "2026.11.23 08:25 (수정 08:32)",
+   "time_verdict": "맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-23 08:25",
+   "published_kst": "2026-11-23 08:20",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 4,
+   "title": "[증시 AI충격파] 삼성증권 \"코스피, 하단 지지선 4,300선 될 것\"",
+   "og_title": "[증시 AI충격파] 삼성증권 \"코스피, 하단 지지선 4,300선 될 것\"",
+   "title_same": true,
+   "time_row": "2026.11.23 08:19 (수정 08:20)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 08:19",
+    "수정 2026-11-23 08:20"
+   ],
+   "first_kst": "2026-11-23 08:19",
+   "published_kst": "2026-11-23 08:19",
+   "status": 200,
+   "today": true,
+   "press_row": "연합인포맥스",
+   "site": "연합인포맥스"
+  },
+  {
+   "row": 5,
+   "title": "무섭게 떨어졌는데 또 샀다…개미들 퇴직연금 베팅한 곳",
+   "og_title": "무섭게 떨어졌는데 또 샀다…개미들 퇴직연금 베팅한 곳",
+   "title_same": true,
+   "time_row": "2026.11.23 07:28 (수정 07:40)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:28",
+    "수정 2026-11-23 07:40"
+   ],
+   "first_kst": "2026-11-23 07:28",
+   "published_kst": "2026-11-23 07:28",
+   "status": 200,
+   "today": true,
+   "press_row": "한국경제",
+   "site": "한국경제"
+  },
+  {
+   "row": 6,
+   "title": "[분석] 다시 매크로 이벤트로 시선 이동..한국 금통위와 美 물가",
+   "og_title": "[분석] 다시 매크로 이벤트로 시선 이동..한국 금통위와 美 물가 - 알파경제",
+   "title_same": true,
+   "time_row": "2026.11.23 08:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 08:00"
+   ],
+   "first_kst": "2026-11-23 08:00",
+   "published_kst": "2026-11-23 08:00",
+   "status": 200,
+   "today": true,
+   "press_row": "알파경제",
+   "site": "알파경제"
+  },
+  {
+   "row": 7,
+   "title": "달러자산 쌓아도 환율 불안…해외증권투자가 변동성 키웠다",
+   "og_title": "달러자산 쌓아도 환율 불안…해외증권투자가 변동성 키워 - 이비엔(EBN)뉴스센터",
+   "title_same": false,
+   "time_row": "2026.11.23 06:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:00",
+    "수정 2026-11-23 07:26"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "published_kst": "2026-11-23 06:00",
+   "status": 200,
+   "today": true,
+   "press_row": "이비엔(EBN)뉴스센터",
+   "site": "이비엔(EBN)뉴스센터"
+  },
+  {
+   "row": 8,
+   "title": "내년 공시가 현실화율 동결…비강남·경기남부 상승률 비상",
+   "og_title": "내년 공시가 현실화율 동결…비강남·경기남부 상승률 비상 - 국회뉴스",
+   "title_same": true,
+   "time_row": "2026.11.23 06:21",
+   "time_verdict": "대조 못 함",
+   "time_basis": null,
+   "shown": [],
+   "first_kst": null,
+   "published_kst": null,
+   "status": 200,
+   "today": null,
+   "press_row": "국회뉴스",
+   "site": null
+  },
+  {
+   "row": 9,
+   "title": "“남성 100만원 벌 때 여성은 72만원”…한국의 씁쓸한 현실",
+   "og_title": "“남성 100만원 벌 때 여성은 72만원”…한국의 씁쓸한 현실 - 매일경제",
+   "title_same": true,
+   "time_row": "2026.11.23 06:34 (수정 06:48)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:34",
+    "업데이트 2026-11-23 06:48"
+   ],
+   "first_kst": "2026-11-23 06:34",
+   "published_kst": "2026-11-23 06:34",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  }
+ ]
+}

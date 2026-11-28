@@ -1,0 +1,406 @@
+{
+ "run": "t04",
+ "checked_at": "2026-11-23 08:39",
+ "run_day_kst": "2026-11-23",
+ "made": {
+  "rows": null,
+  "open_steps": 15
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/view/AKR20261123018900008",
+   "final": "https://www.yna.co.kr/view/AKR20261123018900008",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[마켓뷰] 'AI투매'에 급락 도미노…'검은월요일' 우려 커진 증시 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-23T08:15:23+09:00",
+   "modified_raw": "2026-11-23T08:15:23+09:00",
+   "published_kst": "2026-11-23 08:15",
+   "shown": [
+    "송고 2026-11-23 08:15"
+   ],
+   "first_kst": "2026-11-23 08:15",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문 보기",
+   "url": "https://www.chosun.com/economy/stock-finance/2026/11/23/2DG3XYUWDVH2TOYZ4C4FGNPJSA/",
+   "final": "https://www.chosun.com/economy/stock-finance/2026/11/23/2DG3XYUWDVH2TOYZ4C4FGNPJSA/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "증안펀드 나오면 바닥?",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T22:44:21.561Z",
+   "modified_raw": "2026-11-22T23:38:06.665Z",
+   "published_kst": "2026-11-23 07:44",
+   "shown": [],
+   "first_kst": "2026-11-23 07:56",
+   "fusion": {
+    "first_publish_date": "2026-11-22T22:56:28.214Z",
+    "display_date": "2026-11-22T22:56:28.214Z",
+    "created_date": "2026-11-22T22:44:21.561Z",
+    "last_updated_date": "2026-11-22T23:38:06.665Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문 보기",
+   "url": "https://www.news1.kr/finance/general-stock/6362079",
+   "final": "https://www.news1.kr/finance/general-stock/6362079",
+   "host": "www.news1.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "코로나 때보다 더 빠진 코스피…외국인 '놀이터' 공매도 금지론 확산",
+   "site": "뉴스1",
+   "published_raw": "2026-11-23T06:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:00",
+   "shown": [],
+   "first_kst": "2026-11-23 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문 보기",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445916",
+   "final": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445916",
+   "host": "news.einfomax.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[韓臺 증시 방어전-④] \"증안펀드 준비하라\"…한발 물러선 韓정부",
+   "site": "연합인포맥스",
+   "published_raw": "2026-11-23T07:43:10+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 07:43",
+   "shown": [
+    "입력 2026-11-23 07:43",
+    "수정 2026-11-23 07:44"
+   ],
+   "first_kst": "2026-11-23 07:43",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문 보기",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166645648672",
+   "final": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166645648672",
+   "host": "marketin.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "\"금리 이달 올리고 내년에 추가 인상…최종 3.5% 전망\"",
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [
+    "등록 2026-11-23 05:00",
+    "수정 2026-11-23 05:00"
+   ],
+   "first_kst": "2026-11-23 05:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문 보기",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01098806645648672",
+   "final": "https://marketin.edaily.co.kr/News/ReadE?newsId=01098806645648672",
+   "host": "marketin.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "원화 실질가치 넉 달 새 14.5% 급등…상승률 세계 1위",
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [
+    "등록 2026-11-23 04:45",
+    "수정 2026-11-23 04:45"
+   ],
+   "first_kst": "2026-11-23 04:45",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문 보기",
+   "url": "https://www.etoday.co.kr/news/view/2651404",
+   "final": "https://www.etoday.co.kr/news/view/2651404",
+   "host": "www.etoday.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "기술주 리스크오프에 상승 압력⋯\"1350원 돌파 시도 가능성\" [환율전망]",
+   "site": "이투데이",
+   "published_raw": "2026-11-23T07:49:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 07:49",
+   "shown": [
+    "입력 2026-11-23 07:49"
+   ],
+   "first_kst": "2026-11-23 07:49",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문 보기",
+   "url": "https://www.etoday.co.kr/news/view/2651135",
+   "final": "https://www.etoday.co.kr/news/view/2651135",
+   "host": "www.etoday.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "레미콘값 다시 올랐다…대형 건설사 공사비 상승 압력",
+   "site": "이투데이",
+   "published_raw": "2026-11-23T06:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:00",
+   "shown": [
+    "입력 2026-11-23 06:00"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문 보기",
+   "url": "https://www.etoday.co.kr/news/view/2650523",
+   "final": "https://www.etoday.co.kr/news/view/2650523",
+   "host": "www.etoday.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[단독] 효성重, AI 전력난 뚫을",
+   "site": "이투데이",
+   "published_raw": "2026-11-23T05:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 05:00",
+   "shown": [
+    "입력 2026-11-23 05:00"
+   ],
+   "first_kst": "2026-11-23 05:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문 보기",
+   "url": "https://m.sedaily.com/article/20117397",
+   "final": "https://m.sedaily.com/article/20117397",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "중진공, 직원이 개발 AI 서비스 실무 에 적용한다",
+   "site": "서울경제",
+   "published_raw": "2026-11-23T06:45:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:45",
+   "shown": [
+    "입력 2026-11-23 06:45"
+   ],
+   "first_kst": "2026-11-23 06:45",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "[마켓뷰] 'AI투매'에 급락 도미노…'검은월요일' 우려 커진 증시",
+   "og_title": "[마켓뷰] 'AI투매'에 급락 도미노…'검은월요일' 우려 커진 증시 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 08:15",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-23 08:15"
+   ],
+   "first_kst": "2026-11-23 08:15",
+   "published_kst": "2026-11-23 08:15",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 1,
+   "title": "증안펀드 나오면 바닥?",
+   "og_title": "증안펀드 나오면 바닥?",
+   "title_same": true,
+   "time_row": "2026-11-23 07:56",
+   "time_verdict": "맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-23 07:56",
+   "published_kst": "2026-11-23 07:44",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 2,
+   "title": "코로나 때보다 더 빠진 코스피…외국인 '놀이터' 공매도 금지론 확산",
+   "og_title": "코로나 때보다 더 빠진 코스피…외국인 '놀이터' 공매도 금지론 확산",
+   "title_same": true,
+   "time_row": "2026-11-23 06:00",
+   "time_verdict": "맞음",
+   "time_basis": "메타 입력",
+   "shown": [],
+   "first_kst": "2026-11-23 06:00",
+   "published_kst": "2026-11-23 06:00",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴스1",
+   "site": "뉴스1"
+  },
+  {
+   "row": 3,
+   "title": "[韓臺 증시 방어전-④] \"증안펀드 준비하라\"…한발 물러선 韓정부",
+   "og_title": "[韓臺 증시 방어전-④] \"증안펀드 준비하라\"…한발 물러선 韓정부",
+   "title_same": true,
+   "time_row": "2026-11-23 07:43",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:43",
+    "수정 2026-11-23 07:44"
+   ],
+   "first_kst": "2026-11-23 07:43",
+   "published_kst": "2026-11-23 07:43",
+   "status": 200,
+   "today": true,
+   "press_row": "연합인포맥스",
+   "site": "연합인포맥스"
+  },
+  {
+   "row": 4,
+   "title": "\"금리 이달 올리고 내년에 추가 인상…최종 3.5% 전망\"",
+   "og_title": "\"금리 이달 올리고 내년에 추가 인상…최종 3.5% 전망\"",
+   "title_same": true,
+   "time_row": "2026-11-23 05:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 05:00",
+    "수정 2026-11-23 05:00"
+   ],
+   "first_kst": "2026-11-23 05:00",
+   "published_kst": null,
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": null
+  },
+  {
+   "row": 5,
+   "title": "원화 실질가치 넉 달 새 14.5% 급등…상승률 세계 1위",
+   "og_title": "원화 실질가치 넉 달 새 14.5% 급등…상승률 세계 1위",
+   "title_same": true,
+   "time_row": "2026-11-23 04:45",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 04:45",
+    "수정 2026-11-23 04:45"
+   ],
+   "first_kst": "2026-11-23 04:45",
+   "published_kst": null,
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": null
+  },
+  {
+   "row": 6,
+   "title": "기술주 리스크오프에 상승 압력⋯\"1350원 돌파 시도 가능성\" [환율전망]",
+   "og_title": "기술주 리스크오프에 상승 압력⋯\"1350원 돌파 시도 가능성\" [환율전망]",
+   "title_same": true,
+   "time_row": "2026-11-23 07:49",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:49"
+   ],
+   "first_kst": "2026-11-23 07:49",
+   "published_kst": "2026-11-23 07:49",
+   "status": 200,
+   "today": true,
+   "press_row": "이투데이",
+   "site": "이투데이"
+  },
+  {
+   "row": 7,
+   "title": "레미콘값 다시 올랐다…대형 건설사 공사비 상승 압력",
+   "og_title": "레미콘값 다시 올랐다…대형 건설사 공사비 상승 압력",
+   "title_same": true,
+   "time_row": "2026-11-23 06:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:00"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "published_kst": "2026-11-23 06:00",
+   "status": 200,
+   "today": true,
+   "press_row": "이투데이",
+   "site": "이투데이"
+  },
+  {
+   "row": 8,
+   "title": "[단독] 효성重, AI 전력난 뚫을 '게임 체인저'⋯반도체 변압기 전담팀 띄웠다 [차세대 전력망戰]",
+   "og_title": "[단독] 효성重, AI 전력난 뚫을",
+   "title_same": true,
+   "time_row": "2026-11-23 05:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 05:00"
+   ],
+   "first_kst": "2026-11-23 05:00",
+   "published_kst": "2026-11-23 05:00",
+   "status": 200,
+   "today": true,
+   "press_row": "이투데이",
+   "site": "이투데이"
+  },
+  {
+   "row": 9,
+   "title": "중진공, 직원이 개발 AI 서비스 실무 에 적용한다",
+   "og_title": "중진공, 직원이 개발 AI 서비스 실무 에 적용한다",
+   "title_same": true,
+   "time_row": "2026-11-23 06:45",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:45"
+   ],
+   "first_kst": "2026-11-23 06:45",
+   "published_kst": "2026-11-23 06:45",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "run": "chat01",
+ "rows": [
+  {
+   "row": 0,
+   "url": "https://www.chosun.com/economy/economy_general/2026/11/22/3FVYB6T4YZBKFEZH5OYZ4N5LKI/",
+   "numbers": []
+  },
+  {
+   "row": 1,
+   "url": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "numbers": [
+    {
+     "n": "2008",
+     "found": true,
+     "as": "2008",
+     "where": "본문 칸"
+    },
+    {
+     "n": "18",
+     "found": true,
+     "as": "18",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 2,
+   "url": "https://www.yna.co.kr/view/AKR20261122042851003",
+   "numbers": [
+    {
+     "n": "152",
+     "found": true,
+     "as": "152",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 3,
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2021822",
+   "numbers": []
+  },
+  {
+   "row": 4,
+   "url": "https://www.yna.co.kr/view/AKR20261120179700003",
+   "numbers": [
+    {
+     "n": "1조",
+     "found": true,
+     "as": "1조",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 5,
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250036.html",
+   "numbers": [
+    {
+     "n": "40",
+     "found": true,
+     "as": "40",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 6,
+   "url": "https://www.yna.co.kr/view/AKR20261121036800003",
+   "numbers": [
+    {
+     "n": "52",
+     "found": true,
+     "as": "52",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 7,
+   "url": "https://www.hani.co.kr/arti/economy/finance/1288483.html",
+   "numbers": []
+  },
+  {
+   "row": 8,
+   "url": "https://www.yna.co.kr/view/AKR20261121040600002",
+   "numbers": [
+    {
+     "n": "40",
+     "found": true,
+     "as": "40",
+     "where": "본문 칸"
+    },
+    {
+     "n": "82",
+     "found": true,
+     "as": "82",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 9,
+   "url": "https://www.yna.co.kr/view/AKR20261122024500003",
+   "numbers": [
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    },
+    {
+     "n": "6조",
+     "found": true,
+     "as": "6조",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  }
+ ]
+}

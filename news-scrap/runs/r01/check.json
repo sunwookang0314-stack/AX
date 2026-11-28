@@ -1,0 +1,413 @@
+{
+ "run": "r01",
+ "checked_at": "2026-11-23 00:18",
+ "run_day_kst": "2026-11-22",
+ "made": {
+  "rows": null,
+  "open_steps": 15
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "final": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합) | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T21:51:42+09:00",
+   "modified_raw": "2026-11-22T21:51:42+09:00",
+   "published_kst": "2026-11-22 21:51",
+   "shown": [
+    "송고 2026-11-22 21:51"
+   ],
+   "first_kst": "2026-11-22 21:51",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문 보기",
+   "url": "https://www.mk.co.kr/news/economy/12215695",
+   "final": "https://www.mk.co.kr/news/economy/12215695",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "\"고물가에 추가 긴축 유력 … 26일 기준금리 0.25%P↑\" - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T17:36:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 17:36",
+   "shown": [
+    "입력 2026-11-22 17:36"
+   ],
+   "first_kst": "2026-11-22 17:36",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문 보기",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890",
+   "final": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890",
+   "host": "news.einfomax.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[외환-주간] 금통위·美 PCE가 온다…AI발 위험회피 어디까지",
+   "site": "연합인포맥스",
+   "published_raw": "2026-11-22T13:00:02+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 13:00",
+   "shown": [
+    "입력 2026-11-22 13:00",
+    "수정 2026-11-22 13:01"
+   ],
+   "first_kst": "2026-11-22 13:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문 보기",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01971286645648344",
+   "final": "https://marketin.edaily.co.kr/News/ReadE?newsId=01971286645648344",
+   "host": "marketin.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“월요일 내 계좌 괜찮을까”…美 반도체 쇼크, 삼전·닉스 여파는",
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [
+    "등록 2026-11-22 21:07",
+    "수정 2026-11-22 21:07"
+   ],
+   "first_kst": "2026-11-22 21:07",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문 보기",
+   "url": "https://m.sedaily.com/amparticle/20117350",
+   "final": "https://m.sedaily.com/amparticle/20117350",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "美 반도체지수 10.7% 급락…코스피, 이번 주 4800선 시험대[마켓시그널]",
+   "site": "서울경제",
+   "published_raw": "2026-11-22T13:49:42+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 13:49",
+   "shown": [
+    "입력 2026-11-22 13:49"
+   ],
+   "first_kst": "2026-11-22 13:49",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문 보기",
+   "url": "https://www.mt.co.kr/stock/2026/11/22/2026112217351612948",
+   "final": "https://www.mt.co.kr/stock/2026/11/22/2026112217351612948",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "'블랙 먼데이' 공포…韓 금리·美 물가가 증시 향방 가른다 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-22T17:41:49+09:00",
+   "modified_raw": "2026-11-22T17:42:11+09:00",
+   "published_kst": "2026-11-22 17:41",
+   "shown": [
+    "입력 2026-11-22 17:41",
+    "수정 2026-11-22 17:42"
+   ],
+   "first_kst": "2026-11-22 17:41",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문 보기",
+   "url": "https://www.donga.com/news/Economy/article/all/20261122/135067604/1",
+   "final": "https://www.donga.com/news/Economy/article/all/20261122/135067604/1",
+   "host": "www.donga.com",
+   "status": 200,
+   "error": null,
+   "og_title": "“12월 반도체 업황, 11월보다 개선되겠지만 개선세는 둔화 예상”",
+   "site": "동아일보",
+   "published_raw": "2026-11-22T16:05:00+09:00",
+   "modified_raw": "2026-11-22T16:23:10+09:00",
+   "published_kst": "2026-11-22 16:05",
+   "shown": [
+    "업데이트 2026-11-22 16:23",
+    "입력 2026-11-22 16:05"
+   ],
+   "first_kst": "2026-11-22 16:05",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문 보기",
+   "url": "https://www.mk.co.kr/news/economy/12215487",
+   "final": "https://www.mk.co.kr/news/economy/12215487",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "韓만 반도체 대박인 줄 알았더니”…中도 수출 108% 폭증 - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T14:28:46+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 14:28",
+   "shown": [
+    "입력 2026-11-22 14:28"
+   ],
+   "first_kst": "2026-11-22 14:28",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문 보기",
+   "url": "https://www.mt.co.kr/index.php/estate/2026/11/22/2026112213331272082",
+   "final": "https://www.mt.co.kr/index.php/estate/2026/11/22/2026112213331272082",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "반포 같은 면적 호가 9억 차…내년 서울 집값 변수 된 '재초환' - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-22T17:37:06+09:00",
+   "modified_raw": "2026-11-22T17:37:12+09:00",
+   "published_kst": "2026-11-22 17:37",
+   "shown": [
+    "입력 2026-11-22 17:37",
+    "수정 2026-11-22 17:37"
+   ],
+   "first_kst": "2026-11-22 17:37",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문 보기",
+   "url": "https://www.mk.co.kr/news/realestate/12215386",
+   "final": "https://www.mk.co.kr/news/realestate/12215386",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“더 작은집 없나요?”…분양가 치솟자 서울 청약신청 80% ‘소형평수’ - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T08:04:37+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 08:04",
+   "shown": [
+    "입력 2026-11-22 08:04"
+   ],
+   "first_kst": "2026-11-22 08:04",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합)",
+   "og_title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합) | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 21:51",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 21:51"
+   ],
+   "first_kst": "2026-11-22 21:51",
+   "published_kst": "2026-11-22 21:51",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 1,
+   "title": "\"고물가에 추가 긴축 유력 … 26일 기준금리 0.25%P↑\"",
+   "og_title": "\"고물가에 추가 긴축 유력 … 26일 기준금리 0.25%P↑\" - 매일경제",
+   "title_same": true,
+   "time_row": "2026-11-22 17:36",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:36"
+   ],
+   "first_kst": "2026-11-22 17:36",
+   "published_kst": "2026-11-22 17:36",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 2,
+   "title": "[외환-주간] 금통위·美 PCE가 온다…AI발 위험회피 어디까지",
+   "og_title": "[외환-주간] 금통위·美 PCE가 온다…AI발 위험회피 어디까지",
+   "title_same": true,
+   "time_row": "2026-11-22 13:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 13:00",
+    "수정 2026-11-22 13:01"
+   ],
+   "first_kst": "2026-11-22 13:00",
+   "published_kst": "2026-11-22 13:00",
+   "status": 200,
+   "today": true,
+   "press_row": "연합인포맥스",
+   "site": "연합인포맥스"
+  },
+  {
+   "row": 3,
+   "title": "“월요일 내 계좌 괜찮을까”…美 반도체 쇼크, 삼전·닉스 여파는",
+   "og_title": "“월요일 내 계좌 괜찮을까”…美 반도체 쇼크, 삼전·닉스 여파는",
+   "title_same": true,
+   "time_row": "2026-11-22 21:07",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-22 21:07",
+    "수정 2026-11-22 21:07"
+   ],
+   "first_kst": "2026-11-22 21:07",
+   "published_kst": null,
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": null
+  },
+  {
+   "row": 4,
+   "title": "美 반도체지수 10.7% 급락…코스피, 이번 주 4800선 시험대[마켓시그널]",
+   "og_title": "美 반도체지수 10.7% 급락…코스피, 이번 주 4800선 시험대[마켓시그널]",
+   "title_same": true,
+   "time_row": "2026-11-22 13:49",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 13:49"
+   ],
+   "first_kst": "2026-11-22 13:49",
+   "published_kst": "2026-11-22 13:49",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 5,
+   "title": "'블랙 먼데이' 공포…韓 금리·美 물가가 증시 향방 가른다",
+   "og_title": "'블랙 먼데이' 공포…韓 금리·美 물가가 증시 향방 가른다 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-22 17:41",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:41",
+    "수정 2026-11-22 17:42"
+   ],
+   "first_kst": "2026-11-22 17:41",
+   "published_kst": "2026-11-22 17:41",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 6,
+   "title": "“12월 반도체 업황, 11월보다 개선되겠지만 개선세는 둔화 예상”",
+   "og_title": "“12월 반도체 업황, 11월보다 개선되겠지만 개선세는 둔화 예상”",
+   "title_same": true,
+   "time_row": "2026-11-22 16:05",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "업데이트 2026-11-22 16:23",
+    "입력 2026-11-22 16:05"
+   ],
+   "first_kst": "2026-11-22 16:05",
+   "published_kst": "2026-11-22 16:05",
+   "status": 200,
+   "today": true,
+   "press_row": "동아일보",
+   "site": "동아일보"
+  },
+  {
+   "row": 7,
+   "title": "韓만 반도체 대박인 줄 알았더니”…中도 수출 108% 폭증",
+   "og_title": "韓만 반도체 대박인 줄 알았더니”…中도 수출 108% 폭증 - 매일경제",
+   "title_same": true,
+   "time_row": "2026-11-22 14:28",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 14:28"
+   ],
+   "first_kst": "2026-11-22 14:28",
+   "published_kst": "2026-11-22 14:28",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 8,
+   "title": "반포 같은 면적 호가 9억 차…내년 서울 집값 변수 된 '재초환'",
+   "og_title": "반포 같은 면적 호가 9억 차…내년 서울 집값 변수 된 '재초환' - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-22 17:37",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:37",
+    "수정 2026-11-22 17:37"
+   ],
+   "first_kst": "2026-11-22 17:37",
+   "published_kst": "2026-11-22 17:37",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 9,
+   "title": "“더 작은집 없나요?”…분양가 치솟자 서울 청약신청 80% '소형평수'",
+   "og_title": "“더 작은집 없나요?”…분양가 치솟자 서울 청약신청 80% ‘소형평수’ - 매일경제",
+   "title_same": true,
+   "time_row": "2026-11-22 08:04",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 08:04"
+   ],
+   "first_kst": "2026-11-22 08:04",
+   "published_kst": "2026-11-22 08:04",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  }
+ ]
+}

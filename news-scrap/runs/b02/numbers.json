@@ -1,0 +1,199 @@
+{
+ "run": "b02",
+ "rows": [
+  {
+   "row": 0,
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55015",
+   "numbers": [
+    {
+     "n": "23",
+     "found": true,
+     "as": "23",
+     "where": "본문 칸"
+    },
+    {
+     "n": "2.77",
+     "found": true,
+     "as": "2.77",
+     "where": "본문 칸"
+    },
+    {
+     "n": "4734",
+     "found": true,
+     "as": "4734",
+     "where": "본문 칸"
+    },
+    {
+     "n": "18",
+     "found": true,
+     "as": "18",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 1,
+   "url": "https://www.jabon.co.kr/news/articleView.html?idxno=9076",
+   "numbers": [
+    {
+     "n": "1336.2",
+     "found": true,
+     "as": "1336.2",
+     "where": "본문 칸"
+    },
+    {
+     "n": "8.8",
+     "found": true,
+     "as": "8.8",
+     "where": "본문 칸"
+    },
+    {
+     "n": "1345.0",
+     "found": true,
+     "as": "1345.0",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 2,
+   "url": "https://www.yna.co.kr/amp/view/AKR20261123020200008",
+   "numbers": [
+    {
+     "n": "2020",
+     "found": true,
+     "as": "2020",
+     "where": "본문 칸"
+    },
+    {
+     "n": "2022",
+     "found": true,
+     "as": "2022",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 3,
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01354646645648672&mediaCodeNo=257",
+   "numbers": [
+    {
+     "n": "1350",
+     "found": true,
+     "as": "1350",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 4,
+   "url": "https://www.yna.co.kr/amp/view/AKR20261121033800008",
+   "numbers": [
+    {
+     "n": "9조",
+     "found": true,
+     "as": "9조",
+     "where": "본문 칸"
+    },
+    {
+     "n": "9,097",
+     "found": true,
+     "as": "9,097",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 5,
+   "url": "https://m.sedaily.com/article/20117476",
+   "numbers": []
+  },
+  {
+   "row": 6,
+   "url": "https://www.yna.co.kr/view/AKR20261122049700003",
+   "numbers": [
+    {
+     "n": "69.0",
+     "found": true,
+     "as": "69.0",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 7,
+   "url": "https://busan.fnnews.com/news/202611230556400244",
+   "numbers": [
+    {
+     "n": "2.8",
+     "found": true,
+     "as": "2.8",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 8,
+   "url": "https://www.yna.co.kr/amp/view/AKR20261121002300002",
+   "numbers": [
+    {
+     "n": "27.8",
+     "found": true,
+     "as": "27.8",
+     "where": "본문 칸"
+    },
+    {
+     "n": "2000",
+     "found": true,
+     "as": "2000",
+     "where": "본문 칸"
+    },
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.62",
+     "found": true,
+     "as": "3.62",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 9,
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01161126645648672",
+   "numbers": [
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3%",
+     "found": true,
+     "as": "3%",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3%",
+     "found": true,
+     "as": "3%",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  }
+ ]
+}

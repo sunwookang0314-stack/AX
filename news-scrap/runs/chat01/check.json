@@ -1,0 +1,406 @@
+{
+ "run": "chat01",
+ "checked_at": "2026-11-23 00:18",
+ "run_day_kst": "2026-11-22",
+ "made": {
+  "rows": null,
+  "open_steps": 0
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "조선일보 원문",
+   "url": "https://www.chosun.com/economy/economy_general/2026/11/22/3FVYB6T4YZBKFEZH5OYZ4N5LKI/",
+   "final": "https://www.chosun.com/economy/economy_general/2026/11/22/3FVYB6T4YZBKFEZH5OYZ4N5LKI/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "증시안정펀드 가동 준비... 2008년 금융위기 후 처음",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T07:48:36.712Z",
+   "modified_raw": "2026-11-22T11:18:38.838Z",
+   "published_kst": "2026-11-22 16:48",
+   "shown": [],
+   "first_kst": "2026-11-22 18:19",
+   "fusion": {
+    "first_publish_date": "2026-11-22T09:19:13.259Z",
+    "display_date": "2026-11-22T09:19:13.259Z",
+    "created_date": "2026-11-22T07:48:36.712Z",
+    "last_updated_date": "2026-11-22T11:18:38.838Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "final": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합) | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T21:51:42+09:00",
+   "modified_raw": "2026-11-22T21:51:42+09:00",
+   "published_kst": "2026-11-22 21:51",
+   "shown": [
+    "송고 2026-11-22 21:51"
+   ],
+   "first_kst": "2026-11-22 21:51",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/view/AKR20261122042851003",
+   "final": "https://www.yna.co.kr/view/AKR20261122042851003",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한전, 고객 등 개인정보 152만여건 유출…주민·계좌번호 포함(종합) | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T19:24:13+09:00",
+   "modified_raw": "2026-11-22T19:24:13+09:00",
+   "published_kst": "2026-11-22 19:24",
+   "shown": [
+    "송고 2026-11-22 19:24"
+   ],
+   "first_kst": "2026-11-22 19:24",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "매일일보 원문",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2021822",
+   "final": "https://www.m-i.kr/news/articleView.html?idxno=2021822",
+   "host": "www.m-i.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한전, 개인정보 152만명분 유출…주민번호·계좌·카드정보 포함 - 매일일보",
+   "site": "매일일보",
+   "published_raw": "2026-11-22T22:01:42+09:00",
+   "modified_raw": "2026-11-22T22:01:42+09:00",
+   "published_kst": "2026-11-22 22:01",
+   "shown": [
+    "승인 2026-11-22 22:01"
+   ],
+   "first_kst": "2026-11-22 22:01",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/view/AKR20261120179700003",
+   "final": "https://www.yna.co.kr/view/AKR20261120179700003",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "'수출 1조달러' 한국, 세계 4위 전망…반도체 빼면 세계 8위 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T06:15:02+09:00",
+   "modified_raw": "2026-11-22T06:15:02+09:00",
+   "published_kst": "2026-11-22 06:15",
+   "shown": [
+    "송고 2026-11-22 06:15"
+   ],
+   "first_kst": "2026-11-22 06:15",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "뉴데일리 원문",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250036.html",
+   "final": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250036.html",
+   "host": "biz.newdaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "수출 1조 달러의",
+   "site": "뉴데일리",
+   "published_raw": "2026-11-22T10:29:57+0000",
+   "modified_raw": "2026-11-22T10:29:57+00:00",
+   "published_kst": "2026-11-22 19:29",
+   "shown": [
+    "입력 2026-11-22 10:29",
+    "수정 2026-11-22 10:29"
+   ],
+   "first_kst": "2026-11-22 10:29",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/view/AKR20261121036800003",
+   "final": "https://www.yna.co.kr/view/AKR20261121036800003",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "내달 강남권 첫 재초환 부담금…서울 52개 단지 1억1천만원씩 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T05:55:20+09:00",
+   "modified_raw": "2026-11-22T13:01:22+09:00",
+   "published_kst": "2026-11-22 05:55",
+   "shown": [
+    "송고 2026-11-22 05:55"
+   ],
+   "first_kst": "2026-11-22 05:55",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "한겨레 원문",
+   "url": "https://www.hani.co.kr/arti/economy/finance/1288483.html",
+   "final": "https://www.hani.co.kr/arti/economy/finance/1288483.html",
+   "host": "www.hani.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락",
+   "site": "한겨레",
+   "published_raw": "2026-11-22T14:12:00+09:00",
+   "modified_raw": "2026-11-22T20:15:00+09:00",
+   "published_kst": "2026-11-22 14:12",
+   "shown": [
+    "수정 2026-11-22 20:15"
+   ],
+   "first_kst": "2026-11-22 14:12",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/view/AKR20261121040600002",
+   "final": "https://www.yna.co.kr/view/AKR20261121040600002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "시련의 '빚투'…40대 마통 연체액 올해 들어 82% 증가 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T05:47:00+09:00",
+   "modified_raw": "2026-11-22T13:42:49+09:00",
+   "published_kst": "2026-11-22 05:47",
+   "shown": [
+    "송고 2026-11-22 05:47"
+   ],
+   "first_kst": "2026-11-22 05:47",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/view/AKR20261122024500003",
+   "final": "https://www.yna.co.kr/view/AKR20261122024500003",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "테슬라 돌풍에 對중국 자동차 무역적자 6조원 역대 최대(종합) | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T13:01:47+09:00",
+   "modified_raw": "2026-11-22T14:57:45+09:00",
+   "published_kst": "2026-11-22 13:01",
+   "shown": [
+    "송고 2026-11-22 13:01"
+   ],
+   "first_kst": "2026-11-22 13:01",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "증시안정펀드 가동 준비... 2008년 금융위기 후 처음",
+   "og_title": "증시안정펀드 가동 준비... 2008년 금융위기 후 처음",
+   "title_same": true,
+   "time_row": "2026-11-22 (약 4시간 전)",
+   "time_verdict": "상대 시각 맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-22 18:19",
+   "published_kst": "2026-11-22 16:48",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 1,
+   "title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합)",
+   "og_title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합) | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 (약 1시간 전)",
+   "time_verdict": "상대 시각 맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 21:51"
+   ],
+   "first_kst": "2026-11-22 21:51",
+   "published_kst": "2026-11-22 21:51",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 2,
+   "title": "한전, 고객 등 개인정보 152만여건 유출…주민·계좌번호 포함(종합)",
+   "og_title": "한전, 고객 등 개인정보 152만여건 유출…주민·계좌번호 포함(종합) | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 19:24",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 19:24"
+   ],
+   "first_kst": "2026-11-22 19:24",
+   "published_kst": "2026-11-22 19:24",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 3,
+   "title": "한전, 개인정보 152만명분 유출…주민번호·계좌·카드정보 포함",
+   "og_title": "한전, 개인정보 152만명분 유출…주민번호·계좌·카드정보 포함 - 매일일보",
+   "title_same": true,
+   "time_row": "2026-11-22 (약 1시간 전)",
+   "time_verdict": "상대 시각 맞음",
+   "time_basis": "화면 승인",
+   "shown": [
+    "승인 2026-11-22 22:01"
+   ],
+   "first_kst": "2026-11-22 22:01",
+   "published_kst": "2026-11-22 22:01",
+   "status": 200,
+   "today": true,
+   "press_row": "매일일보",
+   "site": "매일일보"
+  },
+  {
+   "row": 4,
+   "title": "'수출 1조달러' 한국, 세계 4위 전망…반도체 빼면 세계 8위",
+   "og_title": "'수출 1조달러' 한국, 세계 4위 전망…반도체 빼면 세계 8위 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 06:15",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 06:15"
+   ],
+   "first_kst": "2026-11-22 06:15",
+   "published_kst": "2026-11-22 06:15",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 5,
+   "title": "수출 1조 달러의 '허상' … 반도체 빼면 세계 8위, 취업 유발 효과도 미미",
+   "og_title": "수출 1조 달러의",
+   "title_same": true,
+   "time_row": "2026-11-22 (약 12시간 전)",
+   "time_verdict": "상대 시각 맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 10:29",
+    "수정 2026-11-22 10:29"
+   ],
+   "first_kst": "2026-11-22 10:29",
+   "published_kst": "2026-11-22 19:29",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴데일리",
+   "site": "뉴데일리"
+  },
+  {
+   "row": 6,
+   "title": "내달 강남권 첫 재초환 부담금…서울 52개 단지 1억1천만원씩",
+   "og_title": "내달 강남권 첫 재초환 부담금…서울 52개 단지 1억1천만원씩 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 13:01",
+   "time_verdict": "수정 시각을 적음",
+   "time_basis": "메타 수정",
+   "shown": [
+    "송고 2026-11-22 05:55"
+   ],
+   "first_kst": "2026-11-22 05:55",
+   "published_kst": "2026-11-22 05:55",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 7,
+   "title": "\"위험 피할 곳 현금뿐\"…주식 이어 비트코인, 금·은 가격 모두 폭락",
+   "og_title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락",
+   "title_same": true,
+   "time_row": "2026-11-22 (약 2시간 전)",
+   "time_verdict": "상대 시각(수정 기준)",
+   "time_basis": "화면 수정",
+   "shown": [
+    "수정 2026-11-22 20:15"
+   ],
+   "first_kst": "2026-11-22 14:12",
+   "published_kst": "2026-11-22 14:12",
+   "status": 200,
+   "today": true,
+   "press_row": "한겨레",
+   "site": "한겨레"
+  },
+  {
+   "row": 8,
+   "title": "시련의 '빚투'…40대 마통 연체액 올해 들어 82% 증가",
+   "og_title": "시련의 '빚투'…40대 마통 연체액 올해 들어 82% 증가 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 05:47",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 05:47"
+   ],
+   "first_kst": "2026-11-22 05:47",
+   "published_kst": "2026-11-22 05:47",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 9,
+   "title": "테슬라 돌풍에 對중국 자동차 무역적자 6조원 역대 최대(종합)",
+   "og_title": "테슬라 돌풍에 對중국 자동차 무역적자 6조원 역대 최대(종합) | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 13:01",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 13:01"
+   ],
+   "first_kst": "2026-11-22 13:01",
+   "published_kst": "2026-11-22 13:01",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  }
+ ]
+}

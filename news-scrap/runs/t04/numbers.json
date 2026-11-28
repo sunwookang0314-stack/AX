@@ -1,0 +1,203 @@
+{
+ "run": "t04",
+ "rows": [
+  {
+   "row": 0,
+   "url": "https://www.yna.co.kr/view/AKR20261123018900008",
+   "numbers": [
+    {
+     "n": "200",
+     "found": true,
+     "as": "200",
+     "where": "본문 칸"
+    },
+    {
+     "n": "6.99",
+     "found": true,
+     "as": "6.99",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 1,
+   "url": "https://www.chosun.com/economy/stock-finance/2026/11/23/2DG3XYUWDVH2TOYZ4C4FGNPJSA/",
+   "numbers": [
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "페이지 전체(눈 확인 필요)"
+    },
+    {
+     "n": "7,600",
+     "found": true,
+     "as": "7600",
+     "where": "페이지 전체(눈 확인 필요)"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 2,
+   "url": "https://www.news1.kr/finance/general-stock/6362079",
+   "numbers": [
+    {
+     "n": "47",
+     "found": true,
+     "as": "47",
+     "where": "본문 칸"
+    },
+    {
+     "n": "75.2",
+     "found": true,
+     "as": "75.2",
+     "where": "페이지 전체(눈 확인 필요)"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 3,
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445916",
+   "numbers": []
+  },
+  {
+   "row": 4,
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166645648672",
+   "numbers": [
+    {
+     "n": "11",
+     "found": true,
+     "as": "11",
+     "where": "본문 칸"
+    },
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    },
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.00",
+     "found": true,
+     "as": "3.00",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.25",
+     "found": true,
+     "as": "3.25",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.50",
+     "found": true,
+     "as": "3.50",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 5,
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01098806645648672",
+   "numbers": [
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    },
+    {
+     "n": "95.05",
+     "found": true,
+     "as": "95.05",
+     "where": "본문 칸"
+    },
+    {
+     "n": "14.5",
+     "found": true,
+     "as": "14.5",
+     "where": "본문 칸"
+    },
+    {
+     "n": "64",
+     "found": true,
+     "as": "64",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 6,
+   "url": "https://www.etoday.co.kr/news/view/2651404",
+   "numbers": [
+    {
+     "n": "23",
+     "found": true,
+     "as": "23",
+     "where": "본문 칸"
+    },
+    {
+     "n": "1,342",
+     "found": true,
+     "as": "1342",
+     "where": "본문 칸"
+    },
+    {
+     "n": "1,354",
+     "found": true,
+     "as": "1354",
+     "where": "본문 칸"
+    },
+    {
+     "n": "1,350",
+     "found": true,
+     "as": "1350",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 7,
+   "url": "https://www.etoday.co.kr/news/view/2651135",
+   "numbers": [
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 8,
+   "url": "https://www.etoday.co.kr/news/view/2650523",
+   "numbers": []
+  },
+  {
+   "row": 9,
+   "url": "https://m.sedaily.com/article/20117397",
+   "numbers": [
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "run": "r03",
+ "checked_at": "2026-11-23 00:18",
+ "run_day_kst": "2026-11-22",
+ "made": {
+  "rows": null,
+  "open_steps": 13
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "final": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합) | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T21:51:42+09:00",
+   "modified_raw": "2026-11-22T21:51:42+09:00",
+   "published_kst": "2026-11-22 21:51",
+   "shown": [
+    "송고 2026-11-22 21:51"
+   ],
+   "first_kst": "2026-11-22 21:51",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문 보기",
+   "url": "https://m.sedaily.com/article/20117426",
+   "final": "https://m.sedaily.com/article/20117426",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "전문가 90% “이달 금리 0.25%P 인상”",
+   "site": "서울경제",
+   "published_raw": "2026-11-22T17:46:23+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 17:46",
+   "shown": [
+    "입력 2026-11-22 17:46"
+   ],
+   "first_kst": "2026-11-22 17:46",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문 보기",
+   "url": "https://www.chosun.com/economy/stock-finance/2026/11/22/ODZ3KOZAGRBHFKKOF5TKDQDDAQ/",
+   "final": "https://www.chosun.com/economy/stock-finance/2026/11/22/ODZ3KOZAGRBHFKKOF5TKDQDDAQ/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "주말 美증시도 ‘패닉 투매’... 韓 “월요일 개장이 두렵다”",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T03:55:08.641Z",
+   "modified_raw": "2026-11-22T10:22:14.290Z",
+   "published_kst": "2026-11-22 12:55",
+   "shown": [],
+   "first_kst": "2026-11-22 12:57",
+   "fusion": {
+    "first_publish_date": "2026-11-22T03:57:02.342Z",
+    "display_date": "2026-11-22T03:57:02.342Z",
+    "created_date": "2026-11-22T03:55:08.641Z",
+    "last_updated_date": "2026-11-22T10:22:14.290Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문 보기",
+   "url": "https://www.mt.co.kr/stock/2026/11/22/2026112216291873657",
+   "final": "https://www.mt.co.kr/stock/2026/11/22/2026112216291873657",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한미 증시 동반 급락 반복…추가 하락과 반등 가른 변수는? - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-22T16:49:33+09:00",
+   "modified_raw": "2026-11-22T17:37:36+09:00",
+   "published_kst": "2026-11-22 16:49",
+   "shown": [
+    "입력 2026-11-22 16:49",
+    "수정 2026-11-22 17:37"
+   ],
+   "first_kst": "2026-11-22 16:49",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문 보기",
+   "url": "https://www.hani.co.kr/arti/economy/finance/1288483.html",
+   "final": "https://www.hani.co.kr/arti/economy/finance/1288483.html",
+   "host": "www.hani.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락",
+   "site": "한겨레",
+   "published_raw": "2026-11-22T14:12:00+09:00",
+   "modified_raw": "2026-11-22T20:15:00+09:00",
+   "published_kst": "2026-11-22 14:12",
+   "shown": [
+    "수정 2026-11-22 20:15"
+   ],
+   "first_kst": "2026-11-22 14:12",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문 보기",
+   "url": "https://m.mk.co.kr/amp/12215624",
+   "final": "https://m.mk.co.kr/amp/12215624",
+   "host": "m.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "얼어붙은 IPO시장…줄줄이 상장 철회",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T17:16:28+09:00",
+   "modified_raw": "2026-11-22T19:05:07+09:00",
+   "published_kst": "2026-11-22 17:16",
+   "shown": [
+    "입력 2026-11-22 17:16",
+    "수정 2026-11-22 19:05"
+   ],
+   "first_kst": "2026-11-22 17:16",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문 보기",
+   "url": "https://m.mk.co.kr/amp/12215625",
+   "final": "https://m.mk.co.kr/amp/12215625",
+   "host": "m.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "인텔, 클래식 인수에 … 삼성·미래에셋",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T17:16:28+09:00",
+   "modified_raw": "2026-11-22T17:16:28+09:00",
+   "published_kst": "2026-11-22 17:16",
+   "shown": [
+    "입력 2026-11-22 17:16"
+   ],
+   "first_kst": "2026-11-22 17:16",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문 보기",
+   "url": "https://m.mk.co.kr/amp/12215657",
+   "final": "https://m.mk.co.kr/amp/12215657",
+   "host": "m.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "코스닥 시총 상위 10등에 2곳…이젠",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T17:23:54+09:00",
+   "modified_raw": "2026-11-22T17:23:54+09:00",
+   "published_kst": "2026-11-22 17:23",
+   "shown": [
+    "입력 2026-11-22 17:23"
+   ],
+   "first_kst": "2026-11-22 17:23",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문 보기",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01849926645648344&mediaCodeNo=257",
+   "final": "https://www.edaily.co.kr/News/Read?newsId=01849926645648344&mediaCodeNo=257",
+   "host": "www.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한전도 뚫렸다…고객 152만명 개인정보 유출에 대국민 사과",
+   "site": "이데일리",
+   "published_raw": "2026-11-22T18:22:00+09:00",
+   "modified_raw": "2026-11-22T18:22:00+08:00",
+   "published_kst": "2026-11-22 18:22",
+   "shown": [
+    "등록 2026-11-22 18:22",
+    "수정 2026-11-22 18:22"
+   ],
+   "first_kst": "2026-11-22 18:22",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문 보기",
+   "url": "https://www.hankyung.com/article/2026112090646",
+   "final": "https://www.hankyung.com/article/2026112090646",
+   "host": "www.hankyung.com",
+   "status": 200,
+   "error": null,
+   "og_title": null,
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [],
+   "first_kst": null,
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": null
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합)",
+   "og_title": "블랙먼데이 우려에 증안펀드 18년만에 가동되나…F4 \"준비 착수\"(종합) | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 21:51",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 21:51"
+   ],
+   "first_kst": "2026-11-22 21:51",
+   "published_kst": "2026-11-22 21:51",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 1,
+   "title": "전문가 90% “이달 금리 0.25%P 인상”",
+   "og_title": "전문가 90% “이달 금리 0.25%P 인상”",
+   "title_same": true,
+   "time_row": "2026-11-22 17:46",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:46"
+   ],
+   "first_kst": "2026-11-22 17:46",
+   "published_kst": "2026-11-22 17:46",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 2,
+   "title": "주말 美증시도 '패닉 투매'... 韓 \"월요일 개장이 두렵다\"",
+   "og_title": "주말 美증시도 ‘패닉 투매’... 韓 “월요일 개장이 두렵다”",
+   "title_same": true,
+   "time_row": "2026-11-22 12:57 (업데이트 19:22)",
+   "time_verdict": "맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-22 12:57",
+   "published_kst": "2026-11-22 12:55",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 3,
+   "title": "한미 증시 동반 급락 반복…추가 하락과 반등 가른 변수는?",
+   "og_title": "한미 증시 동반 급락 반복…추가 하락과 반등 가른 변수는? - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-22 16:49 (수정 17:37)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 16:49",
+    "수정 2026-11-22 17:37"
+   ],
+   "first_kst": "2026-11-22 16:49",
+   "published_kst": "2026-11-22 16:49",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 4,
+   "title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락",
+   "og_title": "“위험 피할 곳 현금뿐”…주식 이어 비트코인, 금·은 가격 모두 폭락",
+   "title_same": true,
+   "time_row": "2026-11-22 20:15 (수정)",
+   "time_verdict": "수정 시각을 적음",
+   "time_basis": "화면 수정",
+   "shown": [
+    "수정 2026-11-22 20:15"
+   ],
+   "first_kst": "2026-11-22 14:12",
+   "published_kst": "2026-11-22 14:12",
+   "status": 200,
+   "today": true,
+   "press_row": "한겨레",
+   "site": "한겨레"
+  },
+  {
+   "row": 5,
+   "title": "얼어붙은 IPO시장…줄줄이 상장 철회",
+   "og_title": "얼어붙은 IPO시장…줄줄이 상장 철회",
+   "title_same": true,
+   "time_row": "2026-11-22 17:16 (수정 19:05)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:16",
+    "수정 2026-11-22 19:05"
+   ],
+   "first_kst": "2026-11-22 17:16",
+   "published_kst": "2026-11-22 17:16",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 6,
+   "title": "인텔, 클래식 인수에 … 삼성·미래에셋 '웃음'",
+   "og_title": "인텔, 클래식 인수에 … 삼성·미래에셋",
+   "title_same": true,
+   "time_row": "2026-11-22 17:16",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:16"
+   ],
+   "first_kst": "2026-11-22 17:16",
+   "published_kst": "2026-11-22 17:16",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 7,
+   "title": "코스닥 시총 상위 10등에 2곳…이젠 '로봇' 시대",
+   "og_title": "코스닥 시총 상위 10등에 2곳…이젠",
+   "title_same": true,
+   "time_row": "2026-11-22 17:23",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:23"
+   ],
+   "first_kst": "2026-11-22 17:23",
+   "published_kst": "2026-11-22 17:23",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 8,
+   "title": "한전도 뚫렸다…고객 152만명 개인정보 유출에 대국민 사과",
+   "og_title": "한전도 뚫렸다…고객 152만명 개인정보 유출에 대국민 사과",
+   "title_same": true,
+   "time_row": "2026-11-22 18:22",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-22 18:22",
+    "수정 2026-11-22 18:22"
+   ],
+   "first_kst": "2026-11-22 18:22",
+   "published_kst": "2026-11-22 18:22",
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": "이데일리"
+  },
+  {
+   "row": 9,
+   "title": "\"강남 집값 떨어지니 이런 일이\"…30억 아래 매물 속속 등장 [이송렬의 부동산한입]",
+   "og_title": null,
+   "title_same": false,
+   "time_row": "2026-11-22 12:00 (수정 13:56)",
+   "time_verdict": "대조 못 함",
+   "time_basis": null,
+   "shown": [],
+   "first_kst": null,
+   "published_kst": null,
+   "status": 200,
+   "today": null,
+   "press_row": "한국경제",
+   "site": null
+  }
+ ]
+}

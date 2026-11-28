@@ -1,0 +1,347 @@
+{
+ "runs": [
+  {
+   "run": "b01",
+   "mode": "태스크",
+   "prompt_kind": "스크랩_날짜.txt",
+   "sent_at": "2026-11-22T23:52:19.676Z",
+   "sec": 60.3,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 8,
+   "today": 9,
+   "open_steps": 14,
+   "time": {
+    "맞음": 9,
+    "대조 못 함": 1
+   }
+  },
+  {
+   "run": "b02",
+   "mode": "태스크",
+   "prompt_kind": "스크랩_날짜.txt",
+   "sent_at": "2026-11-23T00:22:22.698Z",
+   "sec": 72.5,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 15,
+   "time": {
+    "맞음": 10
+   }
+  },
+  {
+   "run": "chat01",
+   "mode": "채팅",
+   "prompt_kind": "예약.txt(바로 답한 표)",
+   "sent_at": "2026-11-22T14:11:12.872Z",
+   "sec": null,
+   "hand_needed": null,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 0,
+   "time": {
+    "상대 시각 맞음": 4,
+    "맞음": 4,
+    "수정 시각을 적음": 1,
+    "상대 시각(수정 기준)": 1
+   }
+  },
+  {
+   "run": "r00",
+   "mode": "태스크",
+   "prompt_kind": "시험(5건)",
+   "sent_at": "2026-11-22T13:34:00Z",
+   "sec": null,
+   "hand_needed": null,
+   "error": null,
+   "note": "11-22 밤 시험 1회(5건, 다른 지시 — 시각 없이 날짜만, 입력이 여러 번 겹침) — 보낸 시각은 따로 안 남겼고 이 세션 대화 기록으로 22:33~22:35 KST 무렵. 걸린 시간 없음. 같은 지시 집계에서 뺀다.",
+   "state": "대조함",
+   "rows": 5,
+   "opens": 5,
+   "title_same": 5,
+   "today": 5,
+   "open_steps": 5,
+   "time": {
+    "맞음": 4,
+    "미국 태평양 시간(UTC−8)": 1
+   }
+  },
+  {
+   "run": "r01",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T14:01:42.324Z",
+   "sec": 66.5,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 15,
+   "time": {
+    "맞음": 10
+   }
+  },
+  {
+   "run": "r02",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T14:04:27.396Z",
+   "sec": 78.5,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 16,
+   "time": {
+    "맞음": 10
+   }
+  },
+  {
+   "run": "r03",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T14:09:42.124Z",
+   "sec": 56.8,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 9,
+   "today": 9,
+   "open_steps": 13,
+   "time": {
+    "맞음": 8,
+    "수정 시각을 적음": 1,
+    "대조 못 함": 1
+   }
+  },
+  {
+   "run": "sched",
+   "mode": "채팅(예약 걸기)",
+   "prompt_kind": "예약.txt",
+   "sent_at": "2026-11-22T14:11:12.872Z",
+   "sec": null,
+   "hand_needed": null,
+   "error": null,
+   "note": null,
+   "state": "대조 안 됨"
+  },
+  {
+   "run": "sched01",
+   "mode": "예약(낮)",
+   "prompt_kind": "예약.txt",
+   "sent_at": "2026-11-22T22:35:56.257Z",
+   "sec": null,
+   "hand_needed": null,
+   "error": null,
+   "note": "예약 실행 결과를 처음 본 때 = first_seen_at(만든 때의 상한). 앞선 확인 시각은 poll.json.",
+   "state": "대조함",
+   "rows": 10,
+   "opens": 8,
+   "title_same": 8,
+   "today": 6,
+   "open_steps": 0,
+   "time": {
+    "맞음": 3,
+    "대조 못 함": 1,
+    "예약 상대 시각(만든 때 짐작)": 6
+   }
+  },
+  {
+   "run": "t01",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T22:07:27.310Z",
+   "sec": 63.5,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 9,
+   "today": 10,
+   "open_steps": 13,
+   "time": {
+    "맞음": 10
+   }
+  },
+  {
+   "run": "t02",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T22:37:44.497Z",
+   "sec": 60.4,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 18,
+   "time": {
+    "맞음": 10
+   }
+  },
+  {
+   "run": "t03",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T23:07:22.067Z",
+   "sec": 63.5,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 15,
+   "time": {
+    "맞음": 10
+   }
+  },
+  {
+   "run": "t04",
+   "mode": "태스크",
+   "prompt_kind": "스크랩.txt",
+   "sent_at": "2026-11-22T23:37:23.190Z",
+   "sec": 72.5,
+   "hand_needed": 0,
+   "error": null,
+   "note": null,
+   "state": "대조함",
+   "rows": 10,
+   "opens": 10,
+   "title_same": 10,
+   "today": 10,
+   "open_steps": 15,
+   "time": {
+    "맞음": 10
+   }
+  }
+ ],
+ "groups": {
+  "스크랩_날짜.txt · 태스크": {
+   "회": 2,
+   "기사": 20,
+   "열림": 20,
+   "제목 같음": 18,
+   "오늘 기사": 19,
+   "시각 맞음": 19,
+   "시각 대조 못 함": 1,
+   "초 합": 132.8
+  },
+  "예약.txt(바로 답한 표) · 채팅": {
+   "회": 1,
+   "기사": 10,
+   "열림": 10,
+   "제목 같음": 10,
+   "오늘 기사": 10,
+   "시각 상대 시각 맞음": 4,
+   "시각 맞음": 4,
+   "시각 수정 시각을 적음": 1,
+   "시각 상대 시각(수정 기준)": 1
+  },
+  "시험(5건) · 태스크": {
+   "회": 1,
+   "기사": 5,
+   "열림": 5,
+   "제목 같음": 5,
+   "오늘 기사": 5,
+   "시각 맞음": 4,
+   "시각 미국 태평양 시간(UTC−8)": 1
+  },
+  "스크랩.txt · 태스크": {
+   "회": 7,
+   "기사": 70,
+   "열림": 70,
+   "제목 같음": 68,
+   "오늘 기사": 69,
+   "시각 맞음": 68,
+   "초 합": 461.7,
+   "시각 수정 시각을 적음": 1,
+   "시각 대조 못 함": 1
+  },
+  "예약.txt · 예약(낮)": {
+   "회": 1,
+   "기사": 10,
+   "열림": 8,
+   "제목 같음": 8,
+   "오늘 기사": 6,
+   "시각 맞음": 3,
+   "시각 대조 못 함": 1,
+   "시각 예약 상대 시각(만든 때 짐작)": 6
+  }
+ },
+ "planned": [
+  "t01",
+  "t02",
+  "t03",
+  "t04",
+  "b01",
+  "b02"
+ ],
+ "planned_missing": [],
+ "distinct_articles": 106,
+ "repeated_articles": {
+  "https://www.mk.co.kr/news/society/12215765": [
+   "b01",
+   "t01"
+  ],
+  "https://www.yna.co.kr/view/AKR20261122044351002": [
+   "chat01",
+   "r01",
+   "r03"
+  ],
+  "https://www.hani.co.kr/arti/economy/finance/1288483.html": [
+   "chat01",
+   "r03"
+  ],
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890": [
+   "r00",
+   "r01"
+  ],
+  "https://www.donga.com/news/Economy/article/all/20261123/135070401/2": [
+   "t01",
+   "t03"
+  ],
+  "https://m.sedaily.com/article/20117506": [
+   "t01",
+   "t02",
+   "t03"
+  ],
+  "https://m.newspim.com/news/view/20261120000644": [
+   "t01",
+   "t03"
+  ]
+ }
+}

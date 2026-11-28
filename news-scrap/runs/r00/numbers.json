@@ -1,0 +1,110 @@
+{
+ "run": "r00",
+ "rows": [
+  {
+   "row": 0,
+   "url": "https://www.yna.co.kr/amp/view/AKR20261122044300002",
+   "numbers": [
+    {
+     "n": "3개월",
+     "found": true,
+     "as": "3개월",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 1,
+   "url": "https://www.hankyung.com/article/2026112225181",
+   "numbers": [
+    {
+     "n": "20",
+     "found": true,
+     "as": "20",
+     "where": "본문 칸"
+    },
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "0.25",
+     "found": true,
+     "as": "0.25",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.25",
+     "found": true,
+     "as": "3.25",
+     "where": "본문 칸"
+    },
+    {
+     "n": "75",
+     "found": true,
+     "as": "75",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 2,
+   "url": "https://www.joongang.co.kr/article/25480837",
+   "numbers": [
+    {
+     "n": "1조",
+     "found": true,
+     "as": "1조",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 3,
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890",
+   "numbers": [
+    {
+     "n": "23",
+     "found": true,
+     "as": "23",
+     "where": "본문 칸"
+    },
+    {
+     "n": "27",
+     "found": true,
+     "as": "27",
+     "where": "본문 칸"
+    },
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "25",
+     "found": true,
+     "as": "25",
+     "where": "본문 칸"
+    },
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 4,
+   "url": "https://www.mt.co.kr/economy/2026/11/22/2026112214103752081",
+   "numbers": []
+  }
+ ]
+}

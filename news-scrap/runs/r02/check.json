@@ -1,0 +1,417 @@
+{
+ "run": "r02",
+ "checked_at": "2026-11-23 00:18",
+ "run_day_kst": "2026-11-22",
+ "made": {
+  "rows": null,
+  "open_steps": 16
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/view/AKR20261122044300002",
+   "final": "https://www.yna.co.kr/view/AKR20261122044300002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\" | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T18:42:20+09:00",
+   "modified_raw": "2026-11-22T18:42:20+09:00",
+   "published_kst": "2026-11-22 18:42",
+   "shown": [
+    "송고 2026-11-22 18:42"
+   ],
+   "first_kst": "2026-11-22 18:42",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문 보기",
+   "url": "https://www.mk.co.kr/news/stock/12215737",
+   "final": "https://www.mk.co.kr/news/stock/12215737",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "\"증시 방어 총력전\"… 불법 공매도 3개월간 특별감시 - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-22T19:44:06+09:00",
+   "modified_raw": "2026-11-22T23:16:12+09:00",
+   "published_kst": "2026-11-22 19:44",
+   "shown": [
+    "입력 2026-11-22 19:44",
+    "업데이트 2026-11-22 23:16"
+   ],
+   "first_kst": "2026-11-22 19:44",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문 보기",
+   "url": "https://www.hankyung.com/article/2026112224751",
+   "final": "https://www.hankyung.com/article/2026112224751",
+   "host": "www.hankyung.com",
+   "status": 200,
+   "error": null,
+   "og_title": "경제전문가 80% \"내년에도 3% 넘게 성장\"",
+   "site": "한국경제",
+   "published_raw": "2026-11-22T17:44:59+09:00",
+   "modified_raw": "2026-11-22T20:26:00+09:00",
+   "published_kst": "2026-11-22 17:44",
+   "shown": [
+    "입력 2026-11-22 17:44",
+    "수정 2026-11-22 20:26"
+   ],
+   "first_kst": "2026-11-22 17:44",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문 보기",
+   "url": "https://mobile.newsis.com/view/NISX20261120_0003877274",
+   "final": "https://mobile.newsis.com/view/NISX20261120_0003877274",
+   "host": "mobile.newsis.com",
+   "status": 200,
+   "error": null,
+   "og_title": "뛰는 성장률, 잡히지 않는 물가…한은, 금주 금리 인상 전망",
+   "site": "뉴시스",
+   "published_raw": "2026-11-22T06:16:24+09:00",
+   "modified_raw": "2026/11/22T06:16:24+09:00",
+   "published_kst": "2026-11-22 06:16",
+   "shown": [
+    "등록 2026-11-22 06:00",
+    "최종수정 2026-11-22 06:16",
+    "수정 2026-11-22 06:16"
+   ],
+   "first_kst": "2026-11-22 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문 보기",
+   "url": "https://www.news1.kr/economy/trend/6361840",
+   "final": "https://www.news1.kr/economy/trend/6361840",
+   "host": "www.news1.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[이번주 경제]올해 마지막 금통위…금리 올리고 성장률도 높일 듯",
+   "site": "뉴스1",
+   "published_raw": "2026-11-22T10:00:25+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 10:00",
+   "shown": [],
+   "first_kst": "2026-11-22 10:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문 보기",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166645648344",
+   "final": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166645648344",
+   "host": "marketin.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "美물가 경계 vs 韓금리인상…환율, 엇갈린 긴축 변수 주목",
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [
+    "등록 2026-11-22 07:00",
+    "수정 2026-11-22 07:00"
+   ],
+   "first_kst": "2026-11-22 07:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문 보기",
+   "url": "https://www.mt.co.kr/amp/economy/2026/11/22/2026112009174020853",
+   "final": "https://www.mt.co.kr/amp/economy/2026/11/22/2026112009174020853",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "수출 1조달러 달성에 성장률 줄상향...내년 성장 과제는 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-22T06:30:00+09:00",
+   "modified_raw": "2026-11-22T06:30:12+09:00",
+   "published_kst": "2026-11-22 06:30",
+   "shown": [
+    "입력 2026-11-22 06:30",
+    "수정 2026-11-22 06:30"
+   ],
+   "first_kst": "2026-11-22 06:30",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문 보기",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250033.html",
+   "final": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250033.html",
+   "host": "biz.newdaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "'집값 17억' 넘는 30대만 1만8000명 … 세금 폭탄에 증여 급증 탓 | 뉴데일리",
+   "site": "뉴데일리",
+   "published_raw": "2026-11-22T10:16:46+0000",
+   "modified_raw": "2026-11-22T10:16:46+00:00",
+   "published_kst": "2026-11-22 19:16",
+   "shown": [
+    "입력 2026-11-22 10:16",
+    "수정 2026-11-22 10:16"
+   ],
+   "first_kst": "2026-11-22 10:16",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문 보기",
+   "url": "https://www.fnnews.com/news/202611221809030906",
+   "final": "https://www.fnnews.com/news/202611221809030906",
+   "host": "www.fnnews.com",
+   "status": 200,
+   "error": null,
+   "og_title": "5대 손보사 민원 75.9% '보험금 보상 불만'",
+   "site": "파이낸셜뉴스",
+   "published_raw": "2026-11-22T18:08:15+09:00",
+   "modified_raw": "2026-11-22T18:08:15+09:00",
+   "published_kst": "2026-11-22 18:08",
+   "shown": [
+    "입력 2026-11-22 18:08",
+    "수정 2026-11-22 18:08"
+   ],
+   "first_kst": "2026-11-22 18:08",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문 보기",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250030.html",
+   "final": "https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250030.html",
+   "host": "biz.newdaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "증시 폭락보다 더 센",
+   "site": "뉴데일리",
+   "published_raw": "2026-11-22T09:50:58+0000",
+   "modified_raw": "2026-11-22T09:50:58+00:00",
+   "published_kst": "2026-11-22 18:50",
+   "shown": [
+    "입력 2026-11-22 09:50",
+    "수정 2026-11-22 09:50"
+   ],
+   "first_kst": "2026-11-22 09:50",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\"",
+   "og_title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\" | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 18:42",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 18:42"
+   ],
+   "first_kst": "2026-11-22 18:42",
+   "published_kst": "2026-11-22 18:42",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 1,
+   "title": "\"증시 방어 총력전\"… 불법 공매도 3개월간 특별감시",
+   "og_title": "\"증시 방어 총력전\"… 불법 공매도 3개월간 특별감시 - 매일경제",
+   "title_same": true,
+   "time_row": "2026-11-22 19:44",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 19:44",
+    "업데이트 2026-11-22 23:16"
+   ],
+   "first_kst": "2026-11-22 19:44",
+   "published_kst": "2026-11-22 19:44",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 2,
+   "title": "경제전문가 80% \"내년에도 3% 넘게 성장\"",
+   "og_title": "경제전문가 80% \"내년에도 3% 넘게 성장\"",
+   "title_same": true,
+   "time_row": "2026-11-22 17:44 (수정 20:26)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:44",
+    "수정 2026-11-22 20:26"
+   ],
+   "first_kst": "2026-11-22 17:44",
+   "published_kst": "2026-11-22 17:44",
+   "status": 200,
+   "today": true,
+   "press_row": "한국경제",
+   "site": "한국경제"
+  },
+  {
+   "row": 3,
+   "title": "뛰는 성장률, 잡히지 않는 물가…한은, 금주 금리 인상 전망",
+   "og_title": "뛰는 성장률, 잡히지 않는 물가…한은, 금주 금리 인상 전망",
+   "title_same": true,
+   "time_row": "2026-11-22 06:00 (수정 06:16)",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-22 06:00",
+    "최종수정 2026-11-22 06:16",
+    "수정 2026-11-22 06:16"
+   ],
+   "first_kst": "2026-11-22 06:00",
+   "published_kst": "2026-11-22 06:16",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴시스",
+   "site": "뉴시스"
+  },
+  {
+   "row": 4,
+   "title": "[이번주 경제]올해 마지막 금통위…금리 올리고 성장률도 높일 듯",
+   "og_title": "[이번주 경제]올해 마지막 금통위…금리 올리고 성장률도 높일 듯",
+   "title_same": true,
+   "time_row": "2026-11-22 10:00",
+   "time_verdict": "맞음",
+   "time_basis": "메타 입력",
+   "shown": [],
+   "first_kst": "2026-11-22 10:00",
+   "published_kst": "2026-11-22 10:00",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴스1",
+   "site": "뉴스1"
+  },
+  {
+   "row": 5,
+   "title": "美물가 경계 vs 韓금리인상…환율, 엇갈린 긴축 변수 주목",
+   "og_title": "美물가 경계 vs 韓금리인상…환율, 엇갈린 긴축 변수 주목",
+   "title_same": true,
+   "time_row": "2026-11-22 07:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-22 07:00",
+    "수정 2026-11-22 07:00"
+   ],
+   "first_kst": "2026-11-22 07:00",
+   "published_kst": null,
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": null
+  },
+  {
+   "row": 6,
+   "title": "수출 1조달러 달성에 성장률 줄상향...내년 성장 과제는",
+   "og_title": "수출 1조달러 달성에 성장률 줄상향...내년 성장 과제는 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-22 06:30",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 06:30",
+    "수정 2026-11-22 06:30"
+   ],
+   "first_kst": "2026-11-22 06:30",
+   "published_kst": "2026-11-22 06:30",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 7,
+   "title": "'집값 17억' 넘는 30대만 1만8000명 … 세금 폭탄에 증여 급증 탓",
+   "og_title": "'집값 17억' 넘는 30대만 1만8000명 … 세금 폭탄에 증여 급증 탓 | 뉴데일리",
+   "title_same": true,
+   "time_row": "2026-11-22 10:16",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 10:16",
+    "수정 2026-11-22 10:16"
+   ],
+   "first_kst": "2026-11-22 10:16",
+   "published_kst": "2026-11-22 19:16",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴데일리",
+   "site": "뉴데일리"
+  },
+  {
+   "row": 8,
+   "title": "5대 손보사 민원 75.9% '보험금 보상 불만'",
+   "og_title": "5대 손보사 민원 75.9% '보험금 보상 불만'",
+   "title_same": true,
+   "time_row": "2026-11-22 18:08",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 18:08",
+    "수정 2026-11-22 18:08"
+   ],
+   "first_kst": "2026-11-22 18:08",
+   "published_kst": "2026-11-22 18:08",
+   "status": 200,
+   "today": true,
+   "press_row": "파이낸셜뉴스",
+   "site": "파이낸셜뉴스"
+  },
+  {
+   "row": 9,
+   "title": "증시 폭락보다 더 센 '비트코인 수직 낙하' … 7주 연속 하락에 6만달러도 붕괴",
+   "og_title": "증시 폭락보다 더 센",
+   "title_same": true,
+   "time_row": "2026-11-22 09:50",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 09:50",
+    "수정 2026-11-22 09:50"
+   ],
+   "first_kst": "2026-11-22 09:50",
+   "published_kst": "2026-11-22 18:50",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴데일리",
+   "site": "뉴데일리"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "run": "r00",
+ "checked_at": "2026-11-23 00:18",
+ "run_day_kst": "2026-11-22",
+ "made": {
+  "rows": null,
+  "open_steps": 5
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "연합뉴스 원문",
+   "url": "https://www.yna.co.kr/amp/view/AKR20261122044300002",
+   "final": "https://www.yna.co.kr/amp/view/AKR20261122044300002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\" | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-22T18:42:20+09:00",
+   "modified_raw": "2026-11-22T18:42:20+09:00",
+   "published_kst": "2026-11-22 18:42",
+   "shown": [
+    "송고 2026-11-22 18:42"
+   ],
+   "first_kst": "2026-11-22 18:42",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "한국경제 원문",
+   "url": "https://www.hankyung.com/article/2026112225181",
+   "final": "https://www.hankyung.com/article/2026112225181",
+   "host": "www.hankyung.com",
+   "status": 200,
+   "error": null,
+   "og_title": "한경 이코노미스트 전원 \"이달 금리 0.25%P 인상\"",
+   "site": "한국경제",
+   "published_raw": "2026-11-22T17:44:37+09:00",
+   "modified_raw": "2026-11-22T20:27:00+09:00",
+   "published_kst": "2026-11-22 17:44",
+   "shown": [
+    "입력 2026-11-22 17:44",
+    "수정 2026-11-22 20:27"
+   ],
+   "first_kst": "2026-11-22 17:44",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "중앙일보 원문",
+   "url": "https://www.joongang.co.kr/article/25480837",
+   "final": "https://www.joongang.co.kr/article/25480837",
+   "host": "www.joongang.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "사상 첫 수출 1조 달러 ‘세계 4위’ 한국, 반도체 뺐더니 벌어진 일  | 중앙일보",
+   "site": "중앙일보",
+   "published_raw": "2026-11-22T17:53:54+09:00",
+   "modified_raw": "2026-11-22T20:51:20+09:00",
+   "published_kst": "2026-11-22 17:53",
+   "shown": [],
+   "first_kst": "2026-11-22 17:53",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "연합인포맥스 원문",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890",
+   "final": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890",
+   "host": "news.einfomax.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[외환-주간] 금통위·美 PCE가 온다…AI발 위험회피 어디까지",
+   "site": "연합인포맥스",
+   "published_raw": "2026-11-22T13:00:02+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-22 13:00",
+   "shown": [
+    "입력 2026-11-22 13:00",
+    "수정 2026-11-22 13:01"
+   ],
+   "first_kst": "2026-11-22 13:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "머니투데이 원문",
+   "url": "https://www.mt.co.kr/economy/2026/11/22/2026112214103752081",
+   "final": "https://www.mt.co.kr/economy/2026/11/22/2026112214103752081",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "농협개혁 입법 막바지…중앙회장 직선제·독립 감사기구 가시화 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-22T14:31:36+09:00",
+   "modified_raw": "2026-11-22T14:31:42+09:00",
+   "published_kst": "2026-11-22 14:31",
+   "shown": [
+    "입력 2026-11-22 14:31",
+    "수정 2026-11-22 14:31"
+   ],
+   "first_kst": "2026-11-22 14:31",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\"",
+   "og_title": "F4 \"시장 상황 따라 증안펀드 바로 가동할 수 있게 준비 착수\" | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-22 18:42",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-22 18:42"
+   ],
+   "first_kst": "2026-11-22 18:42",
+   "published_kst": "2026-11-22 18:42",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 1,
+   "title": "한경 이코노미스트 전원 \"이달 금리 0.25%P 인상\"",
+   "og_title": "한경 이코노미스트 전원 \"이달 금리 0.25%P 인상\"",
+   "title_same": true,
+   "time_row": "2026-11-22 17:44",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 17:44",
+    "수정 2026-11-22 20:27"
+   ],
+   "first_kst": "2026-11-22 17:44",
+   "published_kst": "2026-11-22 17:44",
+   "status": 200,
+   "today": true,
+   "press_row": "한국경제",
+   "site": "한국경제"
+  },
+  {
+   "row": 2,
+   "title": "사상 첫 수출 1조 달러 '세계 4위' 한국, 반도체 뺐더니 벌어진 일",
+   "og_title": "사상 첫 수출 1조 달러 ‘세계 4위’ 한국, 반도체 뺐더니 벌어진 일  | 중앙일보",
+   "title_same": true,
+   "time_row": "2026-11-22 00:53",
+   "time_verdict": "미국 태평양 시간(UTC−8)",
+   "time_basis": "메타 입력",
+   "shown": [],
+   "first_kst": "2026-11-22 17:53",
+   "published_kst": "2026-11-22 17:53",
+   "status": 200,
+   "today": true,
+   "press_row": "중앙일보",
+   "site": "중앙일보"
+  },
+  {
+   "row": 3,
+   "title": "[외환-주간] 금통위·美 PCE가 온다…AI발 위험회피 어디까지",
+   "og_title": "[외환-주간] 금통위·美 PCE가 온다…AI발 위험회피 어디까지",
+   "title_same": true,
+   "time_row": "2026-11-22 13:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 13:00",
+    "수정 2026-11-22 13:01"
+   ],
+   "first_kst": "2026-11-22 13:00",
+   "published_kst": "2026-11-22 13:00",
+   "status": 200,
+   "today": true,
+   "press_row": "연합인포맥스",
+   "site": "연합인포맥스"
+  },
+  {
+   "row": 4,
+   "title": "농협개혁 입법 막바지…중앙회장 직선제·독립 감사기구 가시화",
+   "og_title": "농협개혁 입법 막바지…중앙회장 직선제·독립 감사기구 가시화 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-22 14:31",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-22 14:31",
+    "수정 2026-11-22 14:31"
+   ],
+   "first_kst": "2026-11-22 14:31",
+   "published_kst": "2026-11-22 14:31",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "run": "t01",
+ "checked_at": "2026-11-23 08:39",
+ "run_day_kst": "2026-11-23",
+ "made": {
+  "rows": null,
+  "open_steps": 13
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문 보기",
+   "url": "https://www.donga.com/news/Economy/article/all/20261123/135070401/2",
+   "final": "https://www.donga.com/news/Economy/article/all/20261123/135070401/2",
+   "host": "www.donga.com",
+   "status": 200,
+   "error": null,
+   "og_title": "‘검은 월요일’ 막아라… 정부, 18년만에 증안펀드 가동 준비",
+   "site": "동아일보",
+   "published_raw": "2026-11-23T04:30:00+09:00",
+   "modified_raw": "2026-11-23T04:30:00+09:00",
+   "published_kst": "2026-11-23 04:30",
+   "shown": [
+    "입력 2026-11-23 04:30"
+   ],
+   "first_kst": "2026-11-23 04:30",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문 보기",
+   "url": "https://www.donga.com/news/Economy/article/all/20261123/135070403/2",
+   "final": "https://www.donga.com/news/Economy/article/all/20261123/135070403/2",
+   "host": "www.donga.com",
+   "status": 200,
+   "error": null,
+   "og_title": "엔비디아 조사-對中 수출 규제… 美, 악재 겹치며 ‘AI 패닉 셀’",
+   "site": "동아일보",
+   "published_raw": "2026-11-23T04:30:00+09:00",
+   "modified_raw": "2026-11-23T04:30:00+09:00",
+   "published_kst": "2026-11-23 04:30",
+   "shown": [
+    "입력 2026-11-23 04:30"
+   ],
+   "first_kst": "2026-11-23 04:30",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문 보기",
+   "url": "https://m.sedaily.com/article/20117506",
+   "final": "https://m.sedaily.com/article/20117506",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "site": "서울경제",
+   "published_raw": "2026-11-23T06:10:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:10",
+   "shown": [
+    "입력 2026-11-23 06:10"
+   ],
+   "first_kst": "2026-11-23 06:10",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문 보기",
+   "url": "https://m.newspim.com/news/view/20261120000644",
+   "final": "https://m.newspim.com/news/view/20261120000644",
+   "host": "m.newspim.com",
+   "status": 200,
+   "error": null,
+   "og_title": "[미리보는 증시재료] 美 PCE·한은 금통위 앞둔 증시...코스피 5000선 회복",
+   "site": "뉴스핌",
+   "published_raw": "2026-11-23T06:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:00",
+   "shown": [
+    "등록 2026-11-23 06:00"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/view/AKR20261122010200002",
+   "final": "https://www.yna.co.kr/view/AKR20261122010200002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "주가급락에도 노후자금 반도체 선호 여전…ETF 순매수 지속 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-23T05:55:01+09:00",
+   "modified_raw": "2026-11-23T05:55:01+09:00",
+   "published_kst": "2026-11-23 05:55",
+   "shown": [
+    "송고 2026-11-23 05:55"
+   ],
+   "first_kst": "2026-11-23 05:55",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문 보기",
+   "url": "https://www.donga.com/news/Economy/article/all/20261122/135068702/2",
+   "final": "https://www.donga.com/news/Economy/article/all/20261122/135068702/2",
+   "host": "www.donga.com",
+   "status": 200,
+   "error": null,
+   "og_title": "‘빚투’ 물린 경제허리 40대, 마통 연체액 1년새 82% 급증",
+   "site": "동아일보",
+   "published_raw": "2026-11-23T00:30:00+09:00",
+   "modified_raw": "2026-11-23T00:30:21+09:00",
+   "published_kst": "2026-11-23 00:30",
+   "shown": [
+    "입력 2026-11-23 00:30"
+   ],
+   "first_kst": "2026-11-23 00:30",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문 보기",
+   "url": "https://www.chosun.com/economy/real_estate/2026/11/23/5L6SI562DRAQDLVBX5QGEB6NTE/",
+   "final": "https://www.chosun.com/economy/real_estate/2026/11/23/5L6SI562DRAQDLVBX5QGEB6NTE/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "국토부, 내달부터 재초환 부과 결정… 전국 재건축 조합 “법적 대응 검토”",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T05:02:17.099Z",
+   "modified_raw": "2026-11-22T15:32:00.475Z",
+   "published_kst": "2026-11-22 14:02",
+   "shown": [],
+   "first_kst": "2026-11-23 00:32",
+   "fusion": {
+    "first_publish_date": "2026-11-22T15:32:00Z",
+    "display_date": "2026-11-22T15:32:00Z",
+    "created_date": "2026-11-22T05:02:17.099Z",
+    "last_updated_date": "2026-11-22T15:32:00.475Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문 보기",
+   "url": "https://m.sedaily.com/article/20117505",
+   "final": "https://m.sedaily.com/article/20117505",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "고객 주민·카드번호에 전력망 조달 내역까지…한전 152만건 털렸다",
+   "site": "서울경제",
+   "published_raw": "2026-11-23T05:30:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 05:30",
+   "shown": [
+    "입력 2026-11-23 05:30"
+   ],
+   "first_kst": "2026-11-23 05:30",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문 보기",
+   "url": "https://www.chosun.com/economy/economy_general/2026/11/23/VGVZAUYZZBCOLOB2I3FTN4O2GE/",
+   "final": "https://www.chosun.com/economy/economy_general/2026/11/23/VGVZAUYZZBCOLOB2I3FTN4O2GE/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "“이대로면 1년에 미수금 4조원씩 늘어나” 가스公 사장, ‘요금 인상 필요’ 작심발언",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T06:41:26.585Z",
+   "modified_raw": "2026-11-22T22:23:18.583Z",
+   "published_kst": "2026-11-22 15:41",
+   "shown": [],
+   "first_kst": "2026-11-23 00:33",
+   "fusion": {
+    "first_publish_date": "2026-11-22T15:33:00Z",
+    "display_date": "2026-11-22T15:33:00Z",
+    "created_date": "2026-11-22T06:41:26.585Z",
+    "last_updated_date": "2026-11-22T22:23:18.583Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문 보기",
+   "url": "https://www.mk.co.kr/news/society/12215765",
+   "final": "https://www.mk.co.kr/news/society/12215765",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“남성 100만원 벌 때 여성은 72만원”…한국의 씁쓸한 현실 - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-23T06:34:42+09:00",
+   "modified_raw": "2026-11-23T06:48:40+09:00",
+   "published_kst": "2026-11-23 06:34",
+   "shown": [
+    "입력 2026-11-23 06:34",
+    "업데이트 2026-11-23 06:48"
+   ],
+   "first_kst": "2026-11-23 06:34",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "'검은 월요일' 막아라… 정부, 18년만에 증안펀드 가동 준비",
+   "og_title": "‘검은 월요일’ 막아라… 정부, 18년만에 증안펀드 가동 준비",
+   "title_same": true,
+   "time_row": "2026-11-23 04:30",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 04:30"
+   ],
+   "first_kst": "2026-11-23 04:30",
+   "published_kst": "2026-11-23 04:30",
+   "status": 200,
+   "today": true,
+   "press_row": "동아일보",
+   "site": "동아일보"
+  },
+  {
+   "row": 1,
+   "title": "엔비디아 조사-對中 수출 규제… 美, 악재 겹치며 'AI 패닉 셀'",
+   "og_title": "엔비디아 조사-對中 수출 규제… 美, 악재 겹치며 ‘AI 패닉 셀’",
+   "title_same": true,
+   "time_row": "2026-11-23 04:30",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 04:30"
+   ],
+   "first_kst": "2026-11-23 04:30",
+   "published_kst": "2026-11-23 04:30",
+   "status": 200,
+   "today": true,
+   "press_row": "동아일보",
+   "site": "동아일보"
+  },
+  {
+   "row": 2,
+   "title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "og_title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "title_same": true,
+   "time_row": "2026-11-23 06:10",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:10"
+   ],
+   "first_kst": "2026-11-23 06:10",
+   "published_kst": "2026-11-23 06:10",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 3,
+   "title": "[미리보는 증시재료] 美 PCE·한은 금통위 앞둔 증시...코스피 5000선 회복 '주목'",
+   "og_title": "[미리보는 증시재료] 美 PCE·한은 금통위 앞둔 증시...코스피 5000선 회복",
+   "title_same": true,
+   "time_row": "2026-11-23 06:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 06:00"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "published_kst": "2026-11-23 06:00",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴스핌",
+   "site": "뉴스핌"
+  },
+  {
+   "row": 4,
+   "title": "주가급락에도 노후자금 반도체 선호 여전…ETF 순매수 지속",
+   "og_title": "주가급락에도 노후자금 반도체 선호 여전…ETF 순매수 지속 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 05:55",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-23 05:55"
+   ],
+   "first_kst": "2026-11-23 05:55",
+   "published_kst": "2026-11-23 05:55",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 5,
+   "title": "'빚투' 물린 경제허리 40대, 마통 연체액 1년새 82% 급증",
+   "og_title": "‘빚투’ 물린 경제허리 40대, 마통 연체액 1년새 82% 급증",
+   "title_same": true,
+   "time_row": "2026-11-23 00:30",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 00:30"
+   ],
+   "first_kst": "2026-11-23 00:30",
+   "published_kst": "2026-11-23 00:30",
+   "status": 200,
+   "today": true,
+   "press_row": "동아일보",
+   "site": "동아일보"
+  },
+  {
+   "row": 6,
+   "title": "국토부, 내달부터 재초환 부과 결정… 전국 재건축 조합 “법적 대응 검토”",
+   "og_title": "국토부, 내달부터 재초환 부과 결정… 전국 재건축 조합 “법적 대응 검토”",
+   "title_same": true,
+   "time_row": "2026-11-23 00:32",
+   "time_verdict": "맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-23 00:32",
+   "published_kst": "2026-11-22 14:02",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 7,
+   "title": "고객 주민·카드번호에 전력망 조달 내역까지…한전 152만건 털렸다",
+   "og_title": "고객 주민·카드번호에 전력망 조달 내역까지…한전 152만건 털렸다",
+   "title_same": true,
+   "time_row": "2026-11-23 05:30",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 05:30"
+   ],
+   "first_kst": "2026-11-23 05:30",
+   "published_kst": "2026-11-23 05:30",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 8,
+   "title": "“이대로면 1년에 미수금 4조원씩 늘어나” 가스公 사장, '요금 인상 필요' 작심발언",
+   "og_title": "“이대로면 1년에 미수금 4조원씩 늘어나” 가스公 사장, ‘요금 인상 필요’ 작심발언",
+   "title_same": true,
+   "time_row": "2026-11-23 00:33",
+   "time_verdict": "맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-23 00:33",
+   "published_kst": "2026-11-22 15:41",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 9,
+   "title": "한국 여성 임금, 남성보다 27.8% 적다…OECD 성별 격차 1위",
+   "og_title": "“남성 100만원 벌 때 여성은 72만원”…한국의 씁쓸한 현실 - 매일경제",
+   "title_same": false,
+   "time_row": "2026-11-23 06:34",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:34",
+    "업데이트 2026-11-23 06:48"
+   ],
+   "first_kst": "2026-11-23 06:34",
+   "published_kst": "2026-11-23 06:34",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  }
+ ]
+}

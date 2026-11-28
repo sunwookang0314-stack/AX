@@ -1,0 +1,406 @@
+{
+ "run": "t03",
+ "checked_at": "2026-11-23 08:39",
+ "run_day_kst": "2026-11-23",
+ "made": {
+  "rows": null,
+  "open_steps": 15
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "기사 원문",
+   "url": "https://www.donga.com/news/Economy/article/all/20261123/135070401/2",
+   "final": "https://www.donga.com/news/Economy/article/all/20261123/135070401/2",
+   "host": "www.donga.com",
+   "status": 200,
+   "error": null,
+   "og_title": "‘검은 월요일’ 막아라… 정부, 18년만에 증안펀드 가동 준비",
+   "site": "동아일보",
+   "published_raw": "2026-11-23T04:30:00+09:00",
+   "modified_raw": "2026-11-23T04:30:00+09:00",
+   "published_kst": "2026-11-23 04:30",
+   "shown": [
+    "입력 2026-11-23 04:30"
+   ],
+   "first_kst": "2026-11-23 04:30",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "기사 원문",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445917",
+   "final": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445917",
+   "host": "news.einfomax.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "자사주 매입 한도 푼다지만…증안펀드는 심리 안정 기대",
+   "site": "연합인포맥스",
+   "published_raw": "2026-11-23T07:44:50+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 07:44",
+   "shown": [
+    "입력 2026-11-23 07:44",
+    "수정 2026-11-23 07:45"
+   ],
+   "first_kst": "2026-11-23 07:44",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "기사 원문",
+   "url": "https://www.chosun.com/economy/economy_general/2026/11/23/B3Y72WWHR5FH5HMRUZIJ4MPIXQ/",
+   "final": "https://www.chosun.com/economy/economy_general/2026/11/23/B3Y72WWHR5FH5HMRUZIJ4MPIXQ/",
+   "host": "www.chosun.com",
+   "status": 200,
+   "error": null,
+   "og_title": "26일 올해 마지막 금통위… 금리 ‘3.25%’로 인상 전망",
+   "site": "조선일보",
+   "published_raw": "2026-11-22T07:07:00.759Z",
+   "modified_raw": "2026-11-22T15:31:00.363Z",
+   "published_kst": "2026-11-22 16:07",
+   "shown": [],
+   "first_kst": "2026-11-23 00:31",
+   "fusion": {
+    "first_publish_date": "2026-11-22T15:31:00Z",
+    "display_date": "2026-11-22T15:31:00Z",
+    "created_date": "2026-11-22T07:07:00.759Z",
+    "last_updated_date": "2026-11-22T15:31:00.363Z"
+   },
+   "meta_pub_is_draft": true,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "기사 원문",
+   "url": "https://m.sedaily.com/article/20117506",
+   "final": "https://m.sedaily.com/article/20117506",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "site": "서울경제",
+   "published_raw": "2026-11-23T06:10:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:10",
+   "shown": [
+    "입력 2026-11-23 06:10"
+   ],
+   "first_kst": "2026-11-23 06:10",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "기사 원문",
+   "url": "https://www.news1.kr/economy/employment-labor/6362171",
+   "final": "https://www.news1.kr/economy/employment-labor/6362171",
+   "host": "www.news1.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "정년 65세 '정부 결단' 임박…연장 시기·재고용·청년채용 쟁점",
+   "site": "뉴스1",
+   "published_raw": "2026-11-23T06:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:00",
+   "shown": [],
+   "first_kst": "2026-11-23 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "기사 원문",
+   "url": "https://www.mk.co.kr/news/stock/12215775",
+   "final": "https://www.mk.co.kr/news/stock/12215775",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "반도체주 급락에도 퇴직연금은 샀다…하반기 들어 투자 열기는 ‘뚝’ - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-23T07:15:49+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 07:15",
+   "shown": [
+    "입력 2026-11-23 07:15"
+   ],
+   "first_kst": "2026-11-23 07:15",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "기사 원문",
+   "url": "https://www.mk.co.kr/news/economy/12215783",
+   "final": "https://www.mk.co.kr/news/economy/12215783",
+   "host": "www.mk.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "“어머니도 누나도 저도 혼자삽니다”…집주인 5명 중 1명은 1인가구 - 매일경제",
+   "site": "매일경제",
+   "published_raw": "2026-11-23T07:45:03+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 07:45",
+   "shown": [
+    "입력 2026-11-23 07:45"
+   ],
+   "first_kst": "2026-11-23 07:45",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "기사 원문",
+   "url": "https://m.newspim.com/news/view/20261120000644",
+   "final": "https://m.newspim.com/news/view/20261120000644",
+   "host": "m.newspim.com",
+   "status": 200,
+   "error": null,
+   "og_title": "[미리보는 증시재료] 美 PCE·한은 금통위 앞둔 증시...코스피 5000선 회복",
+   "site": "뉴스핌",
+   "published_raw": "2026-11-23T06:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:00",
+   "shown": [
+    "등록 2026-11-23 06:00"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "기사 원문",
+   "url": "https://www.mt.co.kr/amp/world/2026/11/23/2026112113251950594",
+   "final": "https://www.mt.co.kr/amp/world/2026/11/23/2026112113251950594",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "속절없이 무너진 AI주, 단기 반등 경계해야…PCE 인플레·서버업체 실적[이번주 美 증시는] - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T05:35:00+09:00",
+   "modified_raw": "2026-11-23T05:35:21+09:00",
+   "published_kst": "2026-11-23 05:35",
+   "shown": [
+    "입력 2026-11-23 05:35",
+    "수정 2026-11-23 05:35"
+   ],
+   "first_kst": "2026-11-23 05:35",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "기사 원문",
+   "url": "http://m.fnnews.com/news/202611230554500312",
+   "final": "https://www.fnnews.com/news/202611230554500312",
+   "host": "m.fnnews.com",
+   "status": 200,
+   "error": null,
+   "og_title": "일론 머스크, 데이터센터 건설 늦어질수록 AI 기업들 손실",
+   "site": "파이낸셜뉴스",
+   "published_raw": "2026-11-23T06:03:05+09:00",
+   "modified_raw": "2026-11-23T06:03:05+09:00",
+   "published_kst": "2026-11-23 06:03",
+   "shown": [
+    "입력 2026-11-23 06:03",
+    "수정 2026-11-23 06:03"
+   ],
+   "first_kst": "2026-11-23 06:03",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "'검은 월요일' 막아라… 정부, 18년만에 증안펀드 가동 준비",
+   "og_title": "‘검은 월요일’ 막아라… 정부, 18년만에 증안펀드 가동 준비",
+   "title_same": true,
+   "time_row": "2026-11-23 04:30",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 04:30"
+   ],
+   "first_kst": "2026-11-23 04:30",
+   "published_kst": "2026-11-23 04:30",
+   "status": 200,
+   "today": true,
+   "press_row": "동아일보",
+   "site": "동아일보"
+  },
+  {
+   "row": 1,
+   "title": "자사주 매입 한도 푼다지만…증안펀드는 심리 안정 기대",
+   "og_title": "자사주 매입 한도 푼다지만…증안펀드는 심리 안정 기대",
+   "title_same": true,
+   "time_row": "2026-11-23 07:44",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:44",
+    "수정 2026-11-23 07:45"
+   ],
+   "first_kst": "2026-11-23 07:44",
+   "published_kst": "2026-11-23 07:44",
+   "status": 200,
+   "today": true,
+   "press_row": "연합인포맥스",
+   "site": "연합인포맥스"
+  },
+  {
+   "row": 2,
+   "title": "26일 올해 마지막 금통위… 금리 '3.25%'로 인상 전망",
+   "og_title": "26일 올해 마지막 금통위… 금리 ‘3.25%’로 인상 전망",
+   "title_same": true,
+   "time_row": "2026-11-23 00:31",
+   "time_verdict": "맞음",
+   "time_basis": "기사 데이터 처음 올림",
+   "shown": [],
+   "first_kst": "2026-11-23 00:31",
+   "published_kst": "2026-11-22 16:07",
+   "status": 200,
+   "today": true,
+   "press_row": "조선일보",
+   "site": "조선일보"
+  },
+  {
+   "row": 3,
+   "title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "og_title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "title_same": true,
+   "time_row": "2026-11-23 06:10",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:10"
+   ],
+   "first_kst": "2026-11-23 06:10",
+   "published_kst": "2026-11-23 06:10",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 4,
+   "title": "정년 65세 '정부 결단' 임박…연장 시기·재고용·청년채용 쟁점",
+   "og_title": "정년 65세 '정부 결단' 임박…연장 시기·재고용·청년채용 쟁점",
+   "title_same": true,
+   "time_row": "2026-11-23 06:00",
+   "time_verdict": "맞음",
+   "time_basis": "메타 입력",
+   "shown": [],
+   "first_kst": "2026-11-23 06:00",
+   "published_kst": "2026-11-23 06:00",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴스1",
+   "site": "뉴스1"
+  },
+  {
+   "row": 5,
+   "title": "반도체주 급락에도 퇴직연금은 샀다…하반기 들어 투자 열기는 '뚝'",
+   "og_title": "반도체주 급락에도 퇴직연금은 샀다…하반기 들어 투자 열기는 ‘뚝’ - 매일경제",
+   "title_same": true,
+   "time_row": "2026-11-23 07:15",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:15"
+   ],
+   "first_kst": "2026-11-23 07:15",
+   "published_kst": "2026-11-23 07:15",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 6,
+   "title": "“어머니도 누나도 저도 혼자삽니다”…집주인 5명 중 1명은 1인가구",
+   "og_title": "“어머니도 누나도 저도 혼자삽니다”…집주인 5명 중 1명은 1인가구 - 매일경제",
+   "title_same": true,
+   "time_row": "2026-11-23 07:45",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:45"
+   ],
+   "first_kst": "2026-11-23 07:45",
+   "published_kst": "2026-11-23 07:45",
+   "status": 200,
+   "today": true,
+   "press_row": "매일경제",
+   "site": "매일경제"
+  },
+  {
+   "row": 7,
+   "title": "[미리보는 증시재료] 美 PCE·한은 금통위 앞둔 증시...코스피 5000선 회복 '주목'",
+   "og_title": "[미리보는 증시재료] 美 PCE·한은 금통위 앞둔 증시...코스피 5000선 회복",
+   "title_same": true,
+   "time_row": "2026-11-23 06:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 06:00"
+   ],
+   "first_kst": "2026-11-23 06:00",
+   "published_kst": "2026-11-23 06:00",
+   "status": 200,
+   "today": true,
+   "press_row": "뉴스핌",
+   "site": "뉴스핌"
+  },
+  {
+   "row": 8,
+   "title": "속절없이 무너진 AI주, 단기 반등 경계해야…PCE 인플레·서버업체 실적[이번주 美 증시는]",
+   "og_title": "속절없이 무너진 AI주, 단기 반등 경계해야…PCE 인플레·서버업체 실적[이번주 美 증시는] - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 05:35",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 05:35",
+    "수정 2026-11-23 05:35"
+   ],
+   "first_kst": "2026-11-23 05:35",
+   "published_kst": "2026-11-23 05:35",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 9,
+   "title": "일론 머스크, 데이터센터 건설 늦어질수록 AI 기업들 손실",
+   "og_title": "일론 머스크, 데이터센터 건설 늦어질수록 AI 기업들 손실",
+   "title_same": true,
+   "time_row": "2026-11-23 06:03",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:03",
+    "수정 2026-11-23 06:03"
+   ],
+   "first_kst": "2026-11-23 06:03",
+   "published_kst": "2026-11-23 06:03",
+   "status": 200,
+   "today": true,
+   "press_row": "파이낸셜뉴스",
+   "site": "파이낸셜뉴스"
+  }
+ ]
+}

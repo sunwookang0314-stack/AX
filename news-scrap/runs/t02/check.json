@@ -1,0 +1,421 @@
+{
+ "run": "t02",
+ "checked_at": "2026-11-23 08:39",
+ "run_day_kst": "2026-11-23",
+ "made": {
+  "rows": null,
+  "open_steps": 18
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문",
+   "url": "https://m.sedaily.com/article/20117506",
+   "final": "https://m.sedaily.com/article/20117506",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "site": "서울경제",
+   "published_raw": "2026-11-23T06:10:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 06:10",
+   "shown": [
+    "입력 2026-11-23 06:10"
+   ],
+   "first_kst": "2026-11-23 06:10",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문",
+   "url": "https://www.fnnews.com/news/202611221949067995",
+   "final": "https://www.fnnews.com/news/202611221949067995",
+   "host": "www.fnnews.com",
+   "status": 200,
+   "error": null,
+   "og_title": "\"코스피 4800 깨지면 4300까지\"…증권가가 경고한 추가 하락",
+   "site": "파이낸셜뉴스",
+   "published_raw": "2026-11-23T04:20:00+09:00",
+   "modified_raw": "2026-11-23T04:20:01+09:00",
+   "published_kst": "2026-11-23 04:20",
+   "shown": [
+    "입력 2026-11-23 04:20",
+    "수정 2026-11-23 04:20"
+   ],
+   "first_kst": "2026-11-23 04:20",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문",
+   "url": "https://www.mt.co.kr/world/2026/11/23/2026112219572889784",
+   "final": "https://www.mt.co.kr/world/2026/11/23/2026112219572889784",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "나스닥 5.3% ↓… '검은 월요일' 공포, 고개 드는 'AI 회의론' - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T03:00:00+09:00",
+   "modified_raw": "2026-11-23T03:00:18+09:00",
+   "published_kst": "2026-11-23 03:00",
+   "shown": [
+    "입력 2026-11-23 03:00",
+    "수정 2026-11-23 03:00"
+   ],
+   "first_kst": "2026-11-23 03:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문",
+   "url": "http://m.fnnews.com/news/202611221401563144",
+   "final": "https://www.fnnews.com/news/202611221401563144",
+   "host": "m.fnnews.com",
+   "status": 200,
+   "error": null,
+   "og_title": "SK하이닉스, 저PER화 속도 빨라진다...목표가 105만원 ↓ -BNK證",
+   "site": "파이낸셜뉴스",
+   "published_raw": "2026-11-23T05:59:00+09:00",
+   "modified_raw": "2026-11-23T05:59:04+09:00",
+   "published_kst": "2026-11-23 05:59",
+   "shown": [
+    "입력 2026-11-23 05:59",
+    "수정 2026-11-23 05:59"
+   ],
+   "first_kst": "2026-11-23 05:59",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문",
+   "url": "https://www.mt.co.kr/stock/2026/11/23/2026112220133992273",
+   "final": "https://www.mt.co.kr/stock/2026/11/23/2026112220133992273",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "떨어지는 칼날 잡는 서학개미…  美주식 보관액은 되레 줄었다 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T03:15:00+09:00",
+   "modified_raw": "2026-11-23T03:15:13+09:00",
+   "published_kst": "2026-11-23 03:15",
+   "shown": [
+    "입력 2026-11-23 03:15",
+    "수정 2026-11-23 03:15"
+   ],
+   "first_kst": "2026-11-23 03:15",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문",
+   "url": "https://www.mt.co.kr/amp/economy/2026/11/23/2026112220061628244",
+   "final": "https://www.mt.co.kr/amp/economy/2026/11/23/2026112220061628244",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "전기차, 국내생산세액공제 포함 유력 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T03:15:00+09:00",
+   "modified_raw": "2026-11-23T03:15:14+09:00",
+   "published_kst": "2026-11-23 03:15",
+   "shown": [
+    "입력 2026-11-23 03:15",
+    "수정 2026-11-23 03:15"
+   ],
+   "first_kst": "2026-11-23 03:15",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문",
+   "url": "https://www.mt.co.kr/estate/2026/11/23/2026112219573760650",
+   "final": "https://www.mt.co.kr/estate/2026/11/23/2026112219573760650",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "매물 3주째 늘었는데… 전셋값 뛰었다 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T03:00:00+09:00",
+   "modified_raw": "2026-11-23T03:00:17+09:00",
+   "published_kst": "2026-11-23 03:00",
+   "shown": [
+    "입력 2026-11-23 03:00",
+    "수정 2026-11-23 03:00"
+   ],
+   "first_kst": "2026-11-23 03:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문",
+   "url": "https://www.mt.co.kr/industry/2026/11/23/2026112219572551381",
+   "final": "https://www.mt.co.kr/industry/2026/11/23/2026112219572551381",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "올 재계 인사 '변화'보다 '안정' 택했다 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T03:00:00+09:00",
+   "modified_raw": "2026-11-23T03:00:19+09:00",
+   "published_kst": "2026-11-23 03:00",
+   "shown": [
+    "입력 2026-11-23 03:00",
+    "수정 2026-11-23 03:00"
+   ],
+   "first_kst": "2026-11-23 03:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문",
+   "url": "https://www.mt.co.kr/finance/2026/11/23/2026112219480733934",
+   "final": "https://www.mt.co.kr/finance/2026/11/23/2026112219480733934",
+   "host": "www.mt.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "연임 눈치보기 사라지나… 금융지주 독립이사 임기 손질 - 머니투데이",
+   "site": "머니투데이",
+   "published_raw": "2026-11-23T03:49:00+09:00",
+   "modified_raw": "2026-11-23T03:49:09+09:00",
+   "published_kst": "2026-11-23 03:49",
+   "shown": [
+    "입력 2026-11-23 03:49",
+    "수정 2026-11-23 03:49"
+   ],
+   "first_kst": "2026-11-23 03:49",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01197206645648672&mediaCodeNo=257",
+   "final": "https://www.edaily.co.kr/News/Read?newsId=01197206645648672&mediaCodeNo=257",
+   "host": "www.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "K유통에 닥친 C자본 역습…정부 규칙 없으면 개방 아닌 '방치'",
+   "site": "이데일리",
+   "published_raw": "2026-11-23T05:50:03+09:00",
+   "modified_raw": "2026-11-23T05:50:03+08:00",
+   "published_kst": "2026-11-23 05:50",
+   "shown": [
+    "등록 2026-11-23 05:50",
+    "수정 2026-11-23 05:50"
+   ],
+   "first_kst": "2026-11-23 05:50",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "og_title": "전문가 90% “이달 금리 인상”…최종금리 3.75% 전망도",
+   "title_same": true,
+   "time_row": "2026-11-23 06:10",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 06:10"
+   ],
+   "first_kst": "2026-11-23 06:10",
+   "published_kst": "2026-11-23 06:10",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 1,
+   "title": "\"코스피 4800 깨지면 4300까지\"…증권가가 경고한 추가 하락",
+   "og_title": "\"코스피 4800 깨지면 4300까지\"…증권가가 경고한 추가 하락",
+   "title_same": true,
+   "time_row": "2026-11-23 04:20",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 04:20",
+    "수정 2026-11-23 04:20"
+   ],
+   "first_kst": "2026-11-23 04:20",
+   "published_kst": "2026-11-23 04:20",
+   "status": 200,
+   "today": true,
+   "press_row": "파이낸셜뉴스",
+   "site": "파이낸셜뉴스"
+  },
+  {
+   "row": 2,
+   "title": "나스닥 5.3% ↓… '검은 월요일' 공포, 고개 드는 'AI 회의론'",
+   "og_title": "나스닥 5.3% ↓… '검은 월요일' 공포, 고개 드는 'AI 회의론' - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 03:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 03:00",
+    "수정 2026-11-23 03:00"
+   ],
+   "first_kst": "2026-11-23 03:00",
+   "published_kst": "2026-11-23 03:00",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 3,
+   "title": "SK하이닉스, 저PER화 속도 빨라진다...목표가 105만원 ↓ -BNK證",
+   "og_title": "SK하이닉스, 저PER화 속도 빨라진다...목표가 105만원 ↓ -BNK證",
+   "title_same": true,
+   "time_row": "2026-11-23 05:59",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 05:59",
+    "수정 2026-11-23 05:59"
+   ],
+   "first_kst": "2026-11-23 05:59",
+   "published_kst": "2026-11-23 05:59",
+   "status": 200,
+   "today": true,
+   "press_row": "파이낸셜뉴스",
+   "site": "파이낸셜뉴스"
+  },
+  {
+   "row": 4,
+   "title": "떨어지는 칼날 잡는 서학개미… 美주식 보관액은 되레 줄었다",
+   "og_title": "떨어지는 칼날 잡는 서학개미…  美주식 보관액은 되레 줄었다 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 03:15",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 03:15",
+    "수정 2026-11-23 03:15"
+   ],
+   "first_kst": "2026-11-23 03:15",
+   "published_kst": "2026-11-23 03:15",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 5,
+   "title": "전기차, 국내생산세액공제 포함 유력",
+   "og_title": "전기차, 국내생산세액공제 포함 유력 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 03:15",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 03:15",
+    "수정 2026-11-23 03:15"
+   ],
+   "first_kst": "2026-11-23 03:15",
+   "published_kst": "2026-11-23 03:15",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 6,
+   "title": "매물 3주째 늘었는데… 전셋값 뛰었다",
+   "og_title": "매물 3주째 늘었는데… 전셋값 뛰었다 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 03:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 03:00",
+    "수정 2026-11-23 03:00"
+   ],
+   "first_kst": "2026-11-23 03:00",
+   "published_kst": "2026-11-23 03:00",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 7,
+   "title": "올 재계 인사 '변화'보다 '안정' 택했다",
+   "og_title": "올 재계 인사 '변화'보다 '안정' 택했다 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 03:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 03:00",
+    "수정 2026-11-23 03:00"
+   ],
+   "first_kst": "2026-11-23 03:00",
+   "published_kst": "2026-11-23 03:00",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 8,
+   "title": "연임 눈치보기 사라지나… 금융지주 독립이사 임기 손질",
+   "og_title": "연임 눈치보기 사라지나… 금융지주 독립이사 임기 손질 - 머니투데이",
+   "title_same": true,
+   "time_row": "2026-11-23 03:49",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 03:49",
+    "수정 2026-11-23 03:49"
+   ],
+   "first_kst": "2026-11-23 03:49",
+   "published_kst": "2026-11-23 03:49",
+   "status": 200,
+   "today": true,
+   "press_row": "머니투데이",
+   "site": "머니투데이"
+  },
+  {
+   "row": 9,
+   "title": "K유통에 닥친 C자본 역습…정부 규칙 없으면 개방 아닌 '방치'",
+   "og_title": "K유통에 닥친 C자본 역습…정부 규칙 없으면 개방 아닌 '방치'",
+   "title_same": true,
+   "time_row": "2026-11-23 05:50:03",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 05:50",
+    "수정 2026-11-23 05:50"
+   ],
+   "first_kst": "2026-11-23 05:50",
+   "published_kst": "2026-11-23 05:50",
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": "이데일리"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "run": "r01",
+ "rows": [
+  {
+   "row": 0,
+   "url": "https://www.yna.co.kr/view/AKR20261122044351002",
+   "numbers": [
+    {
+     "n": "24",
+     "found": true,
+     "as": "24",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3개월",
+     "found": true,
+     "as": "3개월",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3개월",
+     "found": true,
+     "as": "3개월",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 1,
+   "url": "https://www.mk.co.kr/news/economy/12215695",
+   "numbers": [
+    {
+     "n": "4명",
+     "found": true,
+     "as": "4명",
+     "where": "본문 칸"
+    },
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "0.25",
+     "found": true,
+     "as": "0.25",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 2,
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445890",
+   "numbers": [
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 3,
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01971286645648344",
+   "numbers": [
+    {
+     "n": "10.73",
+     "found": true,
+     "as": "10.73",
+     "where": "본문 칸"
+    },
+    {
+     "n": "14",
+     "found": true,
+     "as": "14",
+     "where": "본문 칸"
+    },
+    {
+     "n": "23",
+     "found": true,
+     "as": "23",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 4,
+   "url": "https://m.sedaily.com/amparticle/20117350",
+   "numbers": [
+    {
+     "n": "4869.96",
+     "found": true,
+     "as": "4869.96",
+     "where": "본문 칸"
+    },
+    {
+     "n": "4800",
+     "found": true,
+     "as": "4800",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 5,
+   "url": "https://www.mt.co.kr/stock/2026/11/22/2026112217351612948",
+   "numbers": [
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "25",
+     "found": true,
+     "as": "25",
+     "where": "본문 칸"
+    },
+    {
+     "n": "10",
+     "found": true,
+     "as": "10",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 6,
+   "url": "https://www.donga.com/news/Economy/article/all/20261122/135067604/1",
+   "numbers": [
+    {
+     "n": "12",
+     "found": true,
+     "as": "12",
+     "where": "본문 칸"
+    },
+    {
+     "n": "97",
+     "found": true,
+     "as": "97",
+     "where": "페이지 전체(눈 확인 필요)"
+    },
+    {
+     "n": "4개월",
+     "found": true,
+     "as": "4개월",
+     "where": "페이지 전체(눈 확인 필요)"
+    },
+    {
+     "n": "100",
+     "found": true,
+     "as": "100",
+     "where": "페이지 전체(눈 확인 필요)"
+    },
+    {
+     "n": "20",
+     "found": true,
+     "as": "20",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 7,
+   "url": "https://www.mk.co.kr/news/economy/12215487",
+   "numbers": [
+    {
+     "n": "1조",
+     "found": true,
+     "as": "1조",
+     "where": "본문 칸"
+    },
+    {
+     "n": "108.1",
+     "found": true,
+     "as": "108.1",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 8,
+   "url": "https://www.mt.co.kr/index.php/estate/2026/11/22/2026112213331272082",
+   "numbers": [
+    {
+     "n": "9억",
+     "found": true,
+     "as": "9억",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 9,
+   "url": "https://www.mk.co.kr/news/realestate/12215386",
+   "numbers": [
+    {
+     "n": "7개",
+     "found": true,
+     "as": "7개",
+     "where": "본문 칸"
+    },
+    {
+     "n": "84.4",
+     "found": true,
+     "as": "84.4",
+     "where": "본문 칸"
+    },
+    {
+     "n": "60",
+     "found": true,
+     "as": "60",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  }
+ ]
+}

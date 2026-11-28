@@ -1,0 +1,10 @@
+{
+ "run": "sched01",
+ "kind": "sched",
+ "mode": "예약(낮)",
+ "prompt_kind": "예약.txt",
+ "sent_at": "2026-11-22T22:35:56.257Z",
+ "done_at": "2026-11-22T22:35:56.257Z",
+ "first_seen_at": "2026-11-22T22:35:56.257Z",
+ "note": "예약 실행 결과를 처음 본 때 = first_seen_at(만든 때의 상한). 앞선 확인 시각은 poll.json."
+}

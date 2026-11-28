@@ -1,0 +1,193 @@
+{
+ "run": "t02",
+ "rows": [
+  {
+   "row": 0,
+   "url": "https://m.sedaily.com/article/20117506",
+   "numbers": [
+    {
+     "n": "20",
+     "found": true,
+     "as": "20",
+     "where": "본문 칸"
+    },
+    {
+     "n": "18",
+     "found": true,
+     "as": "18",
+     "where": "본문 칸"
+    },
+    {
+     "n": "90",
+     "found": true,
+     "as": "90",
+     "where": "본문 칸"
+    },
+    {
+     "n": "26",
+     "found": true,
+     "as": "26",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.00",
+     "found": true,
+     "as": "3.00",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.25",
+     "found": true,
+     "as": "3.25",
+     "where": "본문 칸"
+    },
+    {
+     "n": "3.75",
+     "found": true,
+     "as": "3.75",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 1,
+   "url": "https://www.fnnews.com/news/202611221949067995",
+   "numbers": [
+    {
+     "n": "4800",
+     "found": true,
+     "as": "4800",
+     "where": "본문 칸"
+    },
+    {
+     "n": "4300",
+     "found": true,
+     "as": "4300",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 2,
+   "url": "https://www.mt.co.kr/world/2026/11/23/2026112219572889784",
+   "numbers": [
+    {
+     "n": "20",
+     "found": true,
+     "as": "20",
+     "where": "본문 칸"
+    },
+    {
+     "n": "5.28",
+     "found": true,
+     "as": "5.28",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 3,
+   "url": "http://m.fnnews.com/news/202611221401563144",
+   "numbers": [
+    {
+     "n": "12",
+     "found": true,
+     "as": "12",
+     "where": "본문 칸"
+    },
+    {
+     "n": "105",
+     "found": true,
+     "as": "105",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "페이지 전체"
+  },
+  {
+   "row": 4,
+   "url": "https://www.mt.co.kr/stock/2026/11/23/2026112220133992273",
+   "numbers": [
+    {
+     "n": "5조",
+     "found": true,
+     "as": "5조",
+     "where": "본문 칸"
+    },
+    {
+     "n": "5,000",
+     "found": true,
+     "as": "5000",
+     "where": "본문 칸"
+    },
+    {
+     "n": "18",
+     "found": true,
+     "as": "18",
+     "where": "본문 칸"
+    },
+    {
+     "n": "1,600",
+     "found": true,
+     "as": "1600",
+     "where": "본문 칸"
+    },
+    {
+     "n": "1,657",
+     "found": true,
+     "as": "1657",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 5,
+   "url": "https://www.mt.co.kr/amp/economy/2026/11/23/2026112220061628244",
+   "numbers": []
+  },
+  {
+   "row": 6,
+   "url": "https://www.mt.co.kr/estate/2026/11/23/2026112219573760650",
+   "numbers": [
+    {
+     "n": "0.03",
+     "found": true,
+     "as": "0.03",
+     "where": "본문 칸"
+    },
+    {
+     "n": "5.0",
+     "found": true,
+     "as": "5.0",
+     "where": "본문 칸"
+    },
+    {
+     "n": "0.14",
+     "found": true,
+     "as": "0.14",
+     "where": "본문 칸"
+    }
+   ],
+   "where": "본문 칸"
+  },
+  {
+   "row": 7,
+   "url": "https://www.mt.co.kr/industry/2026/11/23/2026112219572551381",
+   "numbers": []
+  },
+  {
+   "row": 8,
+   "url": "https://www.mt.co.kr/finance/2026/11/23/2026112219480733934",
+   "numbers": []
+  },
+  {
+   "row": 9,
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01197206645648672&mediaCodeNo=257",
+   "numbers": []
+  }
+ ]
+}

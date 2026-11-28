@@ -1,0 +1,409 @@
+{
+ "run": "b02",
+ "checked_at": "2026-11-23 09:24",
+ "run_day_kst": "2026-11-23",
+ "made": {
+  "rows": 10,
+  "open_steps": 15
+ },
+ "links": [
+  {
+   "i": 0,
+   "anchor": "원문 보기",
+   "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55015",
+   "final": "https://www.koreareport.co.kr/news/articleView.html?idxno=55015",
+   "host": "www.koreareport.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "코스피 2%대 하락 4700대 개장…증안펀드 18년 만에 준비 - 코리아리포트",
+   "site": "코리아리포트",
+   "published_raw": "2026-11-23T09:13:57+09:00",
+   "modified_raw": "2026-11-23T09:13:57+09:00",
+   "published_kst": "2026-11-23 09:13",
+   "shown": [
+    "입력 2026-11-23 09:13"
+   ],
+   "first_kst": "2026-11-23 09:13",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 1,
+   "anchor": "원문 보기",
+   "url": "https://www.jabon.co.kr/news/articleView.html?idxno=9076",
+   "final": "https://www.jabon.co.kr/news/articleView.html?idxno=9076",
+   "host": "www.jabon.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "[외환] 원·달러 1345원 개장…美금리 내려도 달러 뛰었다 - 자본시장뉴스",
+   "site": "자본시장뉴스",
+   "published_raw": "2026-11-23T08:50:00+09:00",
+   "modified_raw": "2026-11-23T09:08:53+09:00",
+   "published_kst": "2026-11-23 08:50",
+   "shown": [
+    "입력 2026-11-23 08:50"
+   ],
+   "first_kst": "2026-11-23 08:50",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 2,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/amp/view/AKR20261123020200008",
+   "final": "https://www.yna.co.kr/amp/view/AKR20261123020200008",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한투증권 \"증안펀드 준비 착수, 시장의 심리 안정 효과 기대\" | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-23T08:23:34+09:00",
+   "modified_raw": "2026-11-23T08:23:34+09:00",
+   "published_kst": "2026-11-23 08:23",
+   "shown": [
+    "송고 2026-11-23 08:23"
+   ],
+   "first_kst": "2026-11-23 08:23",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 3,
+   "anchor": "원문 보기",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01354646645648672&mediaCodeNo=257",
+   "final": "https://www.edaily.co.kr/News/Read?newsId=01354646645648672&mediaCodeNo=257",
+   "host": "www.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "美 기술주 폭락에 원화도 직격탄…환율 1350원 위협[외환브리핑]",
+   "site": "이데일리",
+   "published_raw": "2026-11-23T08:10:14+09:00",
+   "modified_raw": "2026-11-23T08:10:14+08:00",
+   "published_kst": "2026-11-23 08:10",
+   "shown": [
+    "등록 2026-11-23 08:10",
+    "수정 2026-11-23 08:10"
+   ],
+   "first_kst": "2026-11-23 08:10",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 4,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/amp/view/AKR20261121033800008",
+   "final": "https://www.yna.co.kr/amp/view/AKR20261121033800008",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "상반기 급등장에 CB발행 역대최대…최근 급락에 상환부담 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-23T07:00:03+09:00",
+   "modified_raw": "2026-11-23T07:00:03+09:00",
+   "published_kst": "2026-11-23 07:00",
+   "shown": [
+    "송고 2026-11-23 07:00"
+   ],
+   "first_kst": "2026-11-23 07:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 5,
+   "anchor": "원문 보기",
+   "url": "https://m.sedaily.com/article/20117476",
+   "final": "https://m.sedaily.com/article/20117476",
+   "host": "m.sedaily.com",
+   "status": 200,
+   "error": null,
+   "og_title": "증안펀드 준비에도 ‘블랙먼데이’ 경계…이번 주 코스피, 정책 효과 시험대",
+   "site": "서울경제",
+   "published_raw": "2026-11-23T07:00:00+09:00",
+   "modified_raw": null,
+   "published_kst": "2026-11-23 07:00",
+   "shown": [
+    "입력 2026-11-23 07:00"
+   ],
+   "first_kst": "2026-11-23 07:00",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 6,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/view/AKR20261122049700003",
+   "final": "https://www.yna.co.kr/view/AKR20261122049700003",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "내년 공시가 현실화율 동결…비강남·경기남부 상승률 비상 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-23T05:55:01+09:00",
+   "modified_raw": "2026-11-23T05:55:01+09:00",
+   "published_kst": "2026-11-23 05:55",
+   "shown": [
+    "송고 2026-11-23 05:55"
+   ],
+   "first_kst": "2026-11-23 05:55",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 7,
+   "anchor": "원문 보기",
+   "url": "https://busan.fnnews.com/news/202611230556400244",
+   "final": "https://busan.fnnews.com/news/202611230556400244",
+   "host": "busan.fnnews.com",
+   "status": 200,
+   "error": null,
+   "og_title": "주식 물리고 이자 늘고 고물가까지…가계 덮친",
+   "site": "부산파이낸셜뉴스",
+   "published_raw": "2026-11-23",
+   "modified_raw": "2026.11.23 07:54",
+   "published_kst": "2026-11-23 00:00",
+   "shown": [
+    "입력 2026-11-23 05:55",
+    "수정 2026-11-23 07:54"
+   ],
+   "first_kst": "2026-11-23 05:55",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 8,
+   "anchor": "원문 보기",
+   "url": "https://www.yna.co.kr/amp/view/AKR20261121002300002",
+   "final": "https://www.yna.co.kr/amp/view/AKR20261121002300002",
+   "host": "www.yna.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한국 남녀 임금 격차 여전히 OECD 최대…여성이 28% 적어 | 연합뉴스",
+   "site": "연합뉴스",
+   "published_raw": "2026-11-23T05:53:00+09:00",
+   "modified_raw": "2026-11-23T05:53:00+09:00",
+   "published_kst": "2026-11-23 05:53",
+   "shown": [
+    "송고 2026-11-23 05:53"
+   ],
+   "first_kst": "2026-11-23 05:53",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  },
+  {
+   "i": 9,
+   "anchor": "원문 보기",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01161126645648672",
+   "final": "https://marketin.edaily.co.kr/News/ReadE?newsId=01161126645648672",
+   "host": "marketin.edaily.co.kr",
+   "status": 200,
+   "error": null,
+   "og_title": "한은, 올해 성장률 3%대 후반으로 올리나…내년도 상향 여지",
+   "site": null,
+   "published_raw": null,
+   "modified_raw": null,
+   "published_kst": null,
+   "shown": [
+    "등록 2026-11-23 05:01",
+    "수정 2026-11-23 05:01"
+   ],
+   "first_kst": "2026-11-23 05:01",
+   "fusion": null,
+   "meta_pub_is_draft": null,
+   "today": true
+  }
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "title": "코스피 2%대 하락 4700대 개장…증안펀드 18년 만에 준비",
+   "og_title": "코스피 2%대 하락 4700대 개장…증안펀드 18년 만에 준비 - 코리아리포트",
+   "title_same": true,
+   "time_row": "2026-11-23 09:13",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 09:13"
+   ],
+   "first_kst": "2026-11-23 09:13",
+   "published_kst": "2026-11-23 09:13",
+   "status": 200,
+   "today": true,
+   "press_row": "코리아리포트",
+   "site": "코리아리포트"
+  },
+  {
+   "row": 1,
+   "title": "[외환] 원·달러 1345원 개장…美금리 내려도 달러 뛰었다",
+   "og_title": "[외환] 원·달러 1345원 개장…美금리 내려도 달러 뛰었다 - 자본시장뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 08:50",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 08:50"
+   ],
+   "first_kst": "2026-11-23 08:50",
+   "published_kst": "2026-11-23 08:50",
+   "status": 200,
+   "today": true,
+   "press_row": "자본시장뉴스",
+   "site": "자본시장뉴스"
+  },
+  {
+   "row": 2,
+   "title": "한투증권 \"증안펀드 준비 착수, 시장의 심리 안정 효과 기대\"",
+   "og_title": "한투증권 \"증안펀드 준비 착수, 시장의 심리 안정 효과 기대\" | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 08:23",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-23 08:23"
+   ],
+   "first_kst": "2026-11-23 08:23",
+   "published_kst": "2026-11-23 08:23",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 3,
+   "title": "美 기술주 폭락에 원화도 직격탄…환율 1350원 위협[외환브리핑]",
+   "og_title": "美 기술주 폭락에 원화도 직격탄…환율 1350원 위협[외환브리핑]",
+   "title_same": true,
+   "time_row": "2026-11-23 08:10",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 08:10",
+    "수정 2026-11-23 08:10"
+   ],
+   "first_kst": "2026-11-23 08:10",
+   "published_kst": "2026-11-23 08:10",
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": "이데일리"
+  },
+  {
+   "row": 4,
+   "title": "상반기 급등장에 CB발행 역대최대…최근 급락에 상환부담",
+   "og_title": "상반기 급등장에 CB발행 역대최대…최근 급락에 상환부담 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 07:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-23 07:00"
+   ],
+   "first_kst": "2026-11-23 07:00",
+   "published_kst": "2026-11-23 07:00",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 5,
+   "title": "증안펀드 준비에도 '블랙먼데이' 경계…이번 주 코스피, 정책 효과 시험대",
+   "og_title": "증안펀드 준비에도 ‘블랙먼데이’ 경계…이번 주 코스피, 정책 효과 시험대",
+   "title_same": true,
+   "time_row": "2026-11-23 07:00",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 07:00"
+   ],
+   "first_kst": "2026-11-23 07:00",
+   "published_kst": "2026-11-23 07:00",
+   "status": 200,
+   "today": true,
+   "press_row": "서울경제",
+   "site": "서울경제"
+  },
+  {
+   "row": 6,
+   "title": "내년 공시가 현실화율 동결…비강남·경기남부 상승률 비상",
+   "og_title": "내년 공시가 현실화율 동결…비강남·경기남부 상승률 비상 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 05:55",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-23 05:55"
+   ],
+   "first_kst": "2026-11-23 05:55",
+   "published_kst": "2026-11-23 05:55",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 7,
+   "title": "주식 물리고 이자 늘고 고물가까지…가계 덮친 '3중고'",
+   "og_title": "주식 물리고 이자 늘고 고물가까지…가계 덮친",
+   "title_same": true,
+   "time_row": "2026-11-23 05:55",
+   "time_verdict": "맞음",
+   "time_basis": "화면 입력",
+   "shown": [
+    "입력 2026-11-23 05:55",
+    "수정 2026-11-23 07:54"
+   ],
+   "first_kst": "2026-11-23 05:55",
+   "published_kst": "2026-11-23 00:00",
+   "status": 200,
+   "today": true,
+   "press_row": "파이낸셜뉴스",
+   "site": "부산파이낸셜뉴스"
+  },
+  {
+   "row": 8,
+   "title": "한국 남녀 임금 격차 여전히 OECD 최대…여성이 28% 적어",
+   "og_title": "한국 남녀 임금 격차 여전히 OECD 최대…여성이 28% 적어 | 연합뉴스",
+   "title_same": true,
+   "time_row": "2026-11-23 05:53",
+   "time_verdict": "맞음",
+   "time_basis": "화면 송고",
+   "shown": [
+    "송고 2026-11-23 05:53"
+   ],
+   "first_kst": "2026-11-23 05:53",
+   "published_kst": "2026-11-23 05:53",
+   "status": 200,
+   "today": true,
+   "press_row": "연합뉴스",
+   "site": "연합뉴스"
+  },
+  {
+   "row": 9,
+   "title": "한은, 올해 성장률 3%대 후반으로 올리나…내년도 상향 여지",
+   "og_title": "한은, 올해 성장률 3%대 후반으로 올리나…내년도 상향 여지",
+   "title_same": true,
+   "time_row": "2026-11-23 05:01",
+   "time_verdict": "맞음",
+   "time_basis": "화면 등록",
+   "shown": [
+    "등록 2026-11-23 05:01",
+    "수정 2026-11-23 05:01"
+   ],
+   "first_kst": "2026-11-23 05:01",
+   "published_kst": null,
+   "status": 200,
+   "today": true,
+   "press_row": "이데일리",
+   "site": null
+  }
+ ]
+}
