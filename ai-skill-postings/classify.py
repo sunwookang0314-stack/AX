@@ -1,7 +1,7 @@
 """1화 AI 분류: 키워드 걸린 공고(data/count.json)를 AI가 "지원자에게 AI를 요구하나"로 나눈다. 규칙은 topic.md '세는 규칙'.
 
-  --sheet  강선우 정답 시트(data/label.md 읽기용 + data/label.csv 'id'·'정답' 칸) — AI 답은 넣지 않는다(정지점 ③ 블라인드)
-  (없음)   AI 분류 → data/ai.csv('id'·'AI'·'근거'), data/classify.json(모델·지시문·원답). 결과는 화면에 찍지 않는다(강선우가 정답 붙이기 전).
+  --sheet  사람 정답 시트(data/label.md 읽기용 + data/label.csv 'id'·'정답' 칸) — AI 답은 넣지 않는다(정지점 ③ 블라인드)
+  (없음)   AI 분류 → data/ai.csv('id'·'AI'·'근거'), data/classify.json(모델·지시문·원답). 결과는 화면에 찍지 않는다(사람이 정답을 붙이기 전).
 
 AI는 Claude 구독(claude -p --safe-mode: CLAUDE.md·훅·플러그인·MCP 끔, 도구 없음, 세션 저장 안 함). 공고마다 따로 묻는다.
 python -I ax/episodes/2026-11-11-ai-skill-postings/classify.py [--sheet]
@@ -15,7 +15,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 MODEL = "claude-sonnet-5-5"
 NAMES = {"recrutPbancTtl": "제목", "aplyQlfcCn": "응시자격", "prefCn": "우대", "prefCondCn": "우대조건",
          "scrnprcdrMthdExpln": "전형방법", "disqlfcRsn": "결격사유", "ncsCdNmLst": "NCS 직무명"}
-# 2번째 지시문(11-11). 1번째(요구/언급만 두 칸)는 정답을 붙이다 강선우가 "AI 전공 자리와 일반 직무의 AI 활용이 한 칸에 섞인다"를
+# 2번째 지시문(11-11). 1번째(요구/언급만 두 칸)는 정답을 붙이다가 "AI 전공 자리와 일반 직무의 AI 활용이 한 칸에 섞인다"를
 # 찾아 바꿨다(decision.md). 1번째 결과는 data/run1_*로 남겼다 — 지우지 않는다.
 LABELS = ("AI 활용 요구", "AI 전문 채용", "언급만")
 RULE = """기준 질문: AI가 그 자리의 본업인가, 아니면 다른 일을 하는 자리에서 AI를 쓰는 능력을 요구하나?

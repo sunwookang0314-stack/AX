@@ -381,6 +381,15 @@ function urgentWhen(t, T) {
 
 // ── 이동 버튼: 파일·폴더·세션·링크 ──
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+// 열어도 되는 파일 경로만(2026-11-29 보안 검토): 연결은 할 일 글에서 뽑히거나 붙여 넣은 것이라 믿지 않는다 — 넣을 때와 여는 순간 둘 다 본다.
+// 실행되는 파일(실행 파일·스크립트·바로 가기·설치 파일·디스크 이미지), \\서버 공유 경로, 드라이브 뒤 콜론(대체 데이터 스트림)은 안 연다.
+const RUNNABLE = /\.(exe|com|bat|cmd|ps1|psm1|psd1|vbs|vbe|js|jse|wsf|wsh|msi|msp|mst|msix|msixbundle|appx|appxbundle|scr|hta|cpl|chm|jar|lnk|url|pif|reg|scf|inf|msc|xll|application|appref-ms|gadget|diagcab|settingcontent-ms|library-ms|search-ms|website|iso|img|vhd|vhdx)$/i;
+function safePath(p) {
+  p = String(p || "");
+  if (!/^([a-zA-Z]:[\\/]|~\/)/.test(p)) return false;
+  if (p.slice(2).includes(":")) return false;
+  return !RUNNABLE.test(p.replace(/[\\/\s.]+$/, ""));   // 윈도우는 끝의 점·공백을 떼고 연다('a.exe.' = a.exe)
+}
 function detectLink(s) {
   s = String(s || "").trim().replace(/^"(.*)"$/, "$1").trim();
   if (!s) return null;
@@ -388,7 +397,7 @@ function detectLink(s) {
   if (r && UUID.test(r[1])) return { kind: "session", target: r[1].toLowerCase() };
   if (UUID.test(s)) return { kind: "session", target: s.toLowerCase() };
   if (/^https:\/\/\S+$/i.test(s)) return { kind: "url", target: s.slice(0, 500) };
-  if (/^[a-zA-Z]:[\\/]/.test(s) || s.startsWith("~/") || s.startsWith("\\\\")) return { kind: "file", target: s.slice(0, 400) };
+  if (safePath(s.slice(0, 400))) return { kind: "file", target: s.slice(0, 400) };
   return null;
 }
 const linkName = (l) => l.kind === "url" ? "링크" : l.kind === "session" ? "세션" : /\.[a-z0-9]{1,6}$/i.test(l.target) ? "파일" : "폴더";
@@ -416,9 +425,13 @@ async function goLink(t) {
   }
   if (!(await needFull())) return;
   try {
-    if (l.kind === "file") { await desktop.shell.openPath(l.target); status(""); return; }
-    const dir = (l.dir && !/["&|<>^%]/.test(l.dir)) ? l.dir : await findSessionDir(l.target);
-    if (!dir) { status("세션 기록 없음", true); return; }
+    if (l.kind === "file") {
+      if (!safePath(l.target)) { status("열 수 없는 연결(실행 파일·네트워크 경로) · '바꾸기'에서 다시 연결", true); return; }
+      await desktop.shell.openPath(l.target); status(""); return;
+    }
+    // 작업 폴더는 저장된 값(l.dir)을 믿지 않고 이 컴퓨터 세션 기록에서 매번 다시 읽는다(2026-11-29 보안 검토) — 드라이브 경로만, 네트워크 경로·특수문자 거절
+    const dir = await findSessionDir(l.target);
+    if (!dir || !/^[a-zA-Z]:\\/.test(dir) || /["&|<>^%]/.test(dir)) { status("세션 기록 없음", true); return; }
     await desktop.childProcess.exec(`start "TDC" cmd /k claude --resume ${l.target}`, { cwd: dir });
     status(`세션 열림 · ${dir.split(/[\\/]/).pop()}`);
   } catch (e) { status(`열기 실패 · ${e.message}`, true); }
@@ -502,7 +515,7 @@ async function findLinks(title, raw, files) {
   const keys = keywords(title), c = [];
   for (const [re, url, label] of SERVICES) if (re.test(raw)) c.push({ kind: "url", target: url, label, base: 3, s: 3 });
   if (keys.length && files) {
-    const hits = (await fileIndex()).map((f) => ({ f, base: nameScore(f.name, keys) })).filter((x) => x.base >= 2).sort((a, b) => b.base - a.base).slice(0, 12);
+    const hits = (await fileIndex()).filter((f) => safePath(f.path)).map((f) => ({ f, base: nameScore(f.name, keys) })).filter((x) => x.base >= 2).sort((a, b) => b.base - a.base).slice(0, 12);
     for (const { f, base } of hits) {
       const st = await desktop.fs.stat(f.path).catch(() => null);
       c.push({ kind: "file", target: f.path, label: f.dir ? `${f.name} 폴더` : f.name, where: f.path.split("\\").slice(-3, -1).join("\\"), base, s: base + (st ? ageBonus(st.mtimeMs) : 0) + (f.dir ? 0 : 0.3) });
@@ -574,7 +587,7 @@ function editForm(t) {
   const link = el("input", { id: f("link"), type: "text", value: t.link ? (t.link.kind === "session" ? `claude --resume ${t.link.target}` : t.link.target) : "", placeholder: "파일 경로 · https 주소 · 세션 id" });
   const commit = () => {
     const raw = link.value.trim(), l = raw ? detectLink(raw) : null;
-    if (raw && !l) { status("연결 형식: C:\\ 경로 · https 주소 · 세션 id", true); return; }
+    if (raw && !l) { status(/^([a-zA-Z]:[\\/]|~\/|\\\\)/.test(raw.replace(/^"(.*)"$/, "$1")) ? "실행 파일·네트워크 경로는 연결 못 함" : "연결 형식: C:\\ 경로 · https 주소 · 세션 id", true); return; }
     open[t.id] = null;
     save(t.id, { title: title.value.trim().slice(0, 60) || t.title, due: isDate(due.value) ? due.value : null, dueTime: isTime(at.value) ? at.value : null,
       hard: hard.checked, important: imp.checked, question: null, guess: false, link: l ? (l.target === t.link?.target ? t.link : l) : null });
